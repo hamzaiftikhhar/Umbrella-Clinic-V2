@@ -3,9 +3,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { BlogIndexPage } from "@/components/site/BlogIndexPage";
 
 const seo = buildPageSeo({
-  title: "Health & Wellness Blog — Umbrella Health NYC",
+  title: "Health Journal — Umbrella Health NYC Blog",
   description:
-    "Expert guides on primary care, preventive health, chronic conditions, and navigating healthcare in New York City from Umbrella Health physicians.",
+    "Browse physician-written guides by topic: primary care, cardiology, neurology, sleep, pain management, and more — clear answers for NYC patients.",
   path: "/blog",
   crumbs: [{ label: "Home", to: "/" }, { label: "Blog" }],
   robots: { index: true, follow: true },
