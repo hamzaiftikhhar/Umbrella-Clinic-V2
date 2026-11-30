@@ -54,58 +54,32 @@ function buildCategories(posts: BlogPost[]) {
   return [...ordered, ...leftovers];
 }
 
-function PostRow({ post, large = false }: { post: BlogPost; large?: boolean }) {
+function PostCard({ post }: { post: BlogPost }) {
   return (
     <Link
       href={`/blog/${post.slug}`}
-      className={cn(
-        "group grid items-start gap-5 border-b border-border/60 py-7 transition-colors last:border-b-0 sm:gap-8",
-        large
-          ? "sm:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] sm:items-center sm:py-10"
-          : "sm:grid-cols-[11rem_minmax(0,1fr)]",
-      )}
+      className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border/60 bg-card transition-shadow hover:shadow-[var(--shadow-card)]"
     >
-      <div
-        className={cn(
-          "relative overflow-hidden bg-secondary",
-          large ? "aspect-[16/10] sm:aspect-[5/3]" : "aspect-[16/10] sm:aspect-[4/3]",
-        )}
-      >
+      <div className="relative aspect-[16/10] overflow-hidden bg-secondary">
         <GeoImage
           src={post.image}
           alt={post.imageAlt}
           fill
           className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
-          sizes={large ? "(max-width: 640px) 100vw, 55vw" : "(max-width: 640px) 100vw, 176px"}
-          priority={large}
+          sizes="(max-width: 640px) 100vw, 33vw"
         />
       </div>
-      <div className="min-w-0">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
-          <span>{post.category}</span>
-          <span className="font-normal tracking-normal text-muted-foreground normal-case">
-            {post.readTime}
-          </span>
-        </div>
-        <h3
-          className={cn(
-            "font-display mt-2 font-semibold leading-[1.15] tracking-[-0.03em] text-foreground transition-colors group-hover:text-primary",
-            large ? "text-2xl sm:text-3xl lg:text-[2.1rem]" : "text-lg sm:text-xl",
-          )}
-        >
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
+        <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-primary">
+          {post.category}
+        </p>
+        <h3 className="mt-2 text-[1.05rem] font-semibold leading-snug tracking-[-0.02em] text-foreground group-hover:text-primary">
           {post.title}
         </h3>
-        <p
-          className={cn(
-            "mt-2 leading-relaxed text-muted-foreground",
-            large ? "max-w-xl text-base line-clamp-3" : "text-sm line-clamp-2",
-          )}
-        >
+        <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground line-clamp-3">
           {post.excerpt}
         </p>
-        <p className="mt-4 text-sm font-medium text-primary">
-          Read article <span aria-hidden>→</span>
-        </p>
+        <p className="mt-4 text-xs text-muted-foreground">{post.readTime}</p>
       </div>
     </Link>
   );
@@ -118,17 +92,15 @@ export function BlogIndexPage() {
   const categories = useMemo(() => buildCategories(BLOG_POSTS), []);
   const featured = BLOG_POSTS[0];
 
-  const sections = useMemo(() => {
-    return categories
-      .map((cat) => ({
-        ...cat,
-        posts: BLOG_POSTS.filter((p) => p.category === cat.name),
-      }))
-      .filter((section) => section.posts.length > 0);
-  }, [categories]);
+  const filteredPosts = useMemo(() => {
+    if (active === "All") return BLOG_POSTS;
+    return BLOG_POSTS.filter((post) => post.category === active);
+  }, [active]);
 
-  const visibleSections =
-    active === "All" ? sections : sections.filter((section) => section.name === active);
+  const gridPosts =
+    active === "All" && featured
+      ? filteredPosts.filter((post) => post.slug !== featured.slug)
+      : filteredPosts;
 
   const selectCategory = (name: CategoryName) => {
     startTransition(() => setActive(name));
@@ -136,7 +108,7 @@ export function BlogIndexPage() {
 
   return (
     <main>
-      <section className="border-b border-border/50 pt-24 pb-10 sm:pt-28 sm:pb-12">
+      <section className="border-b border-border/50 pt-24 pb-12 sm:pt-28 sm:pb-16">
         <Container size="lg">
           <nav aria-label="Breadcrumb" className="mb-8 text-xs text-muted-foreground">
             <ol className="flex items-center gap-1.5">
@@ -151,144 +123,129 @@ export function BlogIndexPage() {
               </li>
             </ol>
           </nav>
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
+            Umbrella Health Journal
+          </p>
+          <h1 className="font-display mt-3 max-w-4xl text-balance text-4xl font-bold leading-[1.05] tracking-[-0.035em] text-foreground sm:text-6xl">
+            Clear answers for NYC patients.
+          </h1>
+          <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
+            Practical guides from Umbrella Health physicians — pick a topic below to find what you
+            need.
+          </p>
 
-          <div className="grid gap-8 lg:grid-cols-[minmax(0,1.4fr)_minmax(16rem,0.7fr)] lg:items-end lg:gap-16">
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
-                Umbrella Health Journal
-              </p>
-              <h1 className="font-display mt-3 max-w-3xl text-balance text-4xl font-bold leading-[1.05] tracking-[-0.035em] text-foreground sm:text-5xl lg:text-[3.4rem]">
-                Clear answers for NYC patients.
-              </h1>
-              <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
-                Physician-written guides on primary care, heart, brain, sleep, and pain — organized
-                so you can find what you need fast.
-              </p>
-            </div>
-            <dl className="grid grid-cols-2 gap-x-8 gap-y-4 border-t border-border/60 pt-6 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-10">
-              <div>
-                <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-                  Articles
-                </dt>
-                <dd className="font-display mt-1 text-3xl font-semibold tracking-[-0.03em] text-foreground">
-                  {BLOG_POSTS.length}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-                  Topics
-                </dt>
-                <dd className="font-display mt-1 text-3xl font-semibold tracking-[-0.03em] text-foreground">
-                  {categories.length}
-                </dd>
-              </div>
-            </dl>
+          <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Blog categories">
+            <button
+              type="button"
+              onClick={() => selectCategory("All")}
+              className={cn(
+                "rounded-full px-4 py-2 text-sm font-medium transition-colors",
+                active === "All"
+                  ? "bg-primary text-primary-foreground shadow-[var(--shadow-soft)]"
+                  : "bg-secondary text-muted-foreground hover:bg-secondary/80 hover:text-foreground",
+              )}
+              aria-pressed={active === "All"}
+            >
+              All articles
+            </button>
+            {categories.map((cat) => (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => selectCategory(cat.name as CategoryName)}
+                className={cn(
+                  "rounded-full px-4 py-2 text-sm font-medium transition-colors",
+                  active === cat.name
+                    ? "bg-primary text-primary-foreground shadow-[var(--shadow-soft)]"
+                    : "bg-secondary text-muted-foreground hover:bg-secondary/80 hover:text-foreground",
+                )}
+                aria-pressed={active === cat.name}
+              >
+                {cat.name}
+                <span className="ml-1.5 opacity-70">{cat.count}</span>
+              </button>
+            ))}
           </div>
         </Container>
       </section>
 
-      <div className="sticky top-16 z-20 border-b border-border/60 bg-background/90 backdrop-blur-md supports-[backdrop-filter]:bg-background/75">
-        <Container size="lg" className="py-3">
-          <div className="flex items-center gap-3">
-            <p className="shrink-0 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-              Browse
-            </p>
-            <nav
-              aria-label="Blog categories"
-              className={cn(
-                "flex min-w-0 flex-1 gap-1 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden",
-                isPending && "opacity-70",
-              )}
-            >
-              <button
-                type="button"
-                onClick={() => selectCategory("All")}
-                className={cn(
-                  "shrink-0 border px-3 py-1.5 text-sm transition-colors",
-                  active === "All"
-                    ? "border-primary bg-primary text-primary-foreground"
-                    : "border-border/70 bg-background text-muted-foreground hover:border-primary/40 hover:text-foreground",
-                )}
-                aria-pressed={active === "All"}
-              >
-                All
-                <span className="ml-1.5 tabular-nums opacity-70">{BLOG_POSTS.length}</span>
-              </button>
-              {categories.map((cat) => (
-                <button
-                  key={cat.id}
-                  type="button"
-                  onClick={() => selectCategory(cat.name as CategoryName)}
-                  className={cn(
-                    "shrink-0 border px-3 py-1.5 text-sm transition-colors",
-                    active === cat.name
-                      ? "border-primary bg-primary text-primary-foreground"
-                      : "border-border/70 bg-background text-muted-foreground hover:border-primary/40 hover:text-foreground",
-                  )}
-                  aria-pressed={active === cat.name}
-                >
-                  {cat.name}
-                  <span className="ml-1.5 tabular-nums opacity-70">{cat.count}</span>
-                </button>
-              ))}
-            </nav>
-          </div>
-        </Container>
-      </div>
-
       {active === "All" && featured ? (
-        <section className="border-b border-border/50 bg-secondary/25">
+        <section className="border-b border-border/50">
           <Container size="lg" className="py-10 sm:py-14">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
-              Latest
-            </p>
-            <div className="mt-2">
-              <PostRow post={featured} large />
-            </div>
+            <Link
+              href={`/blog/${featured.slug}`}
+              className="group grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14"
+            >
+              <div className="relative aspect-[16/10] overflow-hidden rounded-[1.5rem] bg-secondary">
+                <GeoImage
+                  src={featured.image}
+                  alt={featured.imageAlt}
+                  fill
+                  className="object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  sizes="(max-width: 1024px) 100vw, 55vw"
+                  priority
+                />
+              </div>
+              <div>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+                  {featured.category} · Featured
+                </p>
+                <h2 className="font-display mt-4 text-3xl font-semibold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
+                  {featured.title}
+                </h2>
+                <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+                  {featured.excerpt}
+                </p>
+                <p className="mt-6 text-sm font-medium text-primary">
+                  Read article <span aria-hidden>→</span>
+                </p>
+              </div>
+            </Link>
           </Container>
         </section>
       ) : null}
 
       <section className="py-12 sm:py-16" aria-live="polite">
         <Container size="lg">
-          {visibleSections.map((section) => {
-            const posts =
-              active === "All" && section.posts[0]?.slug === featured?.slug
-                ? section.posts.slice(1)
-                : section.posts;
-            if (posts.length === 0 && active === "All") return null;
+          {active !== "All" ? (
+            <div className="mb-8 flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+                  Topic
+                </p>
+                <h2 className="font-display mt-1 text-2xl font-semibold tracking-[-0.02em] text-foreground sm:text-3xl">
+                  {active}
+                </h2>
+              </div>
+              <p className="text-sm text-muted-foreground">
+                {filteredPosts.length} {filteredPosts.length === 1 ? "article" : "articles"}
+              </p>
+            </div>
+          ) : (
+            <div className="mb-8">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+                More articles
+              </p>
+              <h2 className="font-display mt-1 text-2xl font-semibold tracking-[-0.02em] text-foreground">
+                Browse by topic
+              </h2>
+            </div>
+          )}
 
-            return (
-              <section
-                key={section.id}
-                id={section.id}
-                className="scroll-mt-36 border-b border-border/50 py-10 first:pt-0 last:border-b-0 last:pb-0 sm:py-12"
-              >
-                <header className="mb-2 flex flex-wrap items-end justify-between gap-3">
-                  <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                      Topic
-                    </p>
-                    <h2 className="font-display mt-1 text-2xl font-semibold tracking-[-0.03em] text-foreground sm:text-3xl">
-                      {section.name}
-                    </h2>
-                  </div>
-                  <p className="text-sm tabular-nums text-muted-foreground">
-                    {section.count} {section.count === 1 ? "article" : "articles"}
-                  </p>
-                </header>
-                <div>
-                  {(active === "All" ? posts : section.posts).map((post) => (
-                    <PostRow key={post.slug} post={post} />
-                  ))}
-                </div>
-              </section>
-            );
-          })}
+          <div
+            className={cn(
+              "grid gap-6 sm:grid-cols-2 lg:grid-cols-3",
+              isPending && "opacity-70 transition-opacity",
+            )}
+          >
+            {gridPosts.map((post) => (
+              <PostCard key={post.slug} post={post} />
+            ))}
+          </div>
         </Container>
       </section>
 
-      <CTABanner eyebrow="Ready for care?" title="Talk with" italic="our physicians." />
+      <CTABanner eyebrow="Ready for care?" title="Book with" italic="our physicians." />
     </main>
   );
 }
