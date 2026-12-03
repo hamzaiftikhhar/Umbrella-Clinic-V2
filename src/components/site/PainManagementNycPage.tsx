@@ -45,6 +45,7 @@ import {
   PAIN_WHY_CHOOSE,
 } from "@/data/pain-management-nyc-content";
 import { CLINIC_GOOGLE_MAPS_URL } from "@/lib/site";
+import { CarePartnerSection } from "./CarePartnerSection";
 import {
   Accordion,
   AccordionContent,
@@ -728,7 +729,10 @@ export function PainManagementNycPage() {
         </section>
       )}
 
-      {/* 6. Final CTA */}
+      {/* 6. Care partners — physical therapy */}
+      <CarePartnerSection />
+
+      {/* 7. Final CTA */}
       <section className="section-py border-t border-border/50 bg-[color:var(--cream)]">
         <Container size="lg">
           <Block>
