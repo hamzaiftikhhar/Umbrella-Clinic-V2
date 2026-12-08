@@ -23,7 +23,7 @@ export const contactFormSchema = z.object({
     .trim()
     .min(CONTACT_MESSAGE_MIN, `Message must be at least ${CONTACT_MESSAGE_MIN} characters.`)
     .max(CONTACT_MESSAGE_MAX, `Message must be ${CONTACT_MESSAGE_MAX} characters or fewer.`),
-  /** Honeypot — bots that fill this are rejected silently on the server. */
+  /** Honeypot - bots that fill this are rejected silently on the server. */
   website: z.string().max(200).optional(),
   /** Client-set timestamp (ms) used for a basic timing check. */
   startedAt: z.number().int().positive().optional(),
@@ -53,7 +53,7 @@ export function buildContactEmailBodies(input: { name: string; email: string; me
     "Message:",
     input.message,
     "",
-    "—",
+    " - ",
     "This is a general enquiry from the website contact form.",
     "Please do not expect medical information in this message.",
   ].join("\n");

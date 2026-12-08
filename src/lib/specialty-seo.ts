@@ -11,7 +11,7 @@ export function buildSpecialtyPageSeo(
 ): PageSeo {
   const physicians = physiciansForSpecialty(aeo.specialtyKey);
   return buildPageSeo({
-    title: `${aeo.serviceName} — Umbrella Health`,
+    title: `${aeo.serviceName} - Umbrella Health`,
     description: aeo.serviceDescription,
     path,
     geo: true,
