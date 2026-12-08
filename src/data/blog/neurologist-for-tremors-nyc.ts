@@ -138,7 +138,7 @@ export const neurologistForTremorsNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When Shaking Is an Emergency",
-      subtitle: "Some symptoms can't wait for a booking — call 911.",
+      subtitle: "Some symptoms can't wait for a booking - call 911.",
     },
     { type: "p", text: "Call 911 right away if shaking comes with:" },
     {
