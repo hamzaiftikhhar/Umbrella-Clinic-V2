@@ -156,7 +156,7 @@ function Page() {
                 add-ons. No surprise bills.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <BookButton>Book — we&apos;ll verify coverage</BookButton>
+                <BookButton>Book - we&apos;ll verify coverage</BookButton>
               </div>
             </div>
 
@@ -214,7 +214,7 @@ function Page() {
             ))}
           </div>
           <p className="mt-4 text-xs text-muted-foreground">
-            Don&apos;t see yours? Use the search above — we work with many additional plans.
+            Don&apos;t see yours? Use the search above - we work with many additional plans.
           </p>
         </Container>
       </section>
