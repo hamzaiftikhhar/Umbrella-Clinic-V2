@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.myumbrellahealth.com"),
   title: {
     default: SITE_NAME,
-    template: `%s — ${SITE_NAME}`,
+    template: `%s - ${SITE_NAME}`,
   },
   description:
     "Primary care, specialists, in-house diagnostics, GLP-1 weight loss, and longevity programs under one roof in Lower Manhattan, NYC.",
