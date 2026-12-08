@@ -46,7 +46,7 @@ interface HealthIconProps {
   size?: number;
 }
 
-/** SVG Repo health icons — navy-themed via currentColor duotone layers. */
+/** SVG Repo health icons - navy-themed via currentColor duotone layers. */
 export function HealthIcon({ name, className, size }: HealthIconProps) {
   const Glyph = GLYPHS[name];
   return (

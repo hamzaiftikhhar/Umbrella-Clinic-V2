@@ -60,5 +60,5 @@ export const SVGREPO_HEALTH_ICON_NAMES = [
 
 export type SvgRepoHealthIconName = (typeof SVGREPO_HEALTH_ICON_NAMES)[number];
 
-/** @deprecated Use SvgRepoHealthIconName — kept for PremiumIcon prop compatibility. */
+/** @deprecated Use SvgRepoHealthIconName - kept for PremiumIcon prop compatibility. */
 export type HealthIconName = SvgRepoHealthIconName;

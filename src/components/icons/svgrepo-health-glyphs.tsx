@@ -46,7 +46,7 @@ function Solid({
   );
 }
 
-/** SVG Repo duotone — brain (health/duotone collection). */
+/** SVG Repo duotone - brain (health/duotone collection). */
 export function BrainDuotoneGlyph(props: MedicalGlyphProps) {
   return (
     <Duotone
@@ -62,7 +62,7 @@ export function BrainDuotoneGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo — headache / migraine. */
+/** SVG Repo - headache / migraine. */
 export function HeadacheGlyph(props: MedicalGlyphProps) {
   return (
     <Solid {...props} viewBox="0 0 512 512">
@@ -74,7 +74,7 @@ export function HeadacheGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo — nervous system / spine (neuropathy, movement). */
+/** SVG Repo - nervous system / spine (neuropathy, movement). */
 export function NervousSystemGlyph(props: MedicalGlyphProps) {
   return (
     <Solid {...props} viewBox="0 0 141 260">
@@ -83,7 +83,7 @@ export function NervousSystemGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo duotone — EKG / EEG monitor. */
+/** SVG Repo duotone - EKG / EEG monitor. */
 export function EkgMonitorGlyph(props: MedicalGlyphProps) {
   return (
     <Duotone
@@ -107,7 +107,7 @@ export function EkgMonitorGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo — medical scanner / brain imaging. */
+/** SVG Repo - medical scanner / brain imaging. */
 export function MedicalScannerGlyph(props: MedicalGlyphProps) {
   return (
     <Solid {...props} viewBox="0 0 24 24">
@@ -116,7 +116,7 @@ export function MedicalScannerGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo — sleep / rest. */
+/** SVG Repo - sleep / rest. */
 export function SleepGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -128,7 +128,7 @@ export function SleepGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo duotone — hospital / multispecialty clinic. */
+/** SVG Repo duotone - hospital / multispecialty clinic. */
 export function HospitalGlyph(props: MedicalGlyphProps) {
   return (
     <Duotone
@@ -153,7 +153,7 @@ export function HospitalGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo duotone — heart rate / cardiology. */
+/** SVG Repo duotone - heart rate / cardiology. */
 export function HeartRateGlyph(props: MedicalGlyphProps) {
   return (
     <Duotone
@@ -169,7 +169,7 @@ export function HeartRateGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo duotone — medication / pill. */
+/** SVG Repo duotone - medication / pill. */
 export function PillGlyph(props: MedicalGlyphProps) {
   return (
     <Duotone
@@ -191,7 +191,7 @@ export function PillGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo duotone — lab tube / diagnostics. */
+/** SVG Repo duotone - lab tube / diagnostics. */
 export function LabTubeGlyph(props: MedicalGlyphProps) {
   const { className, size = 22 } = props;
   return (
@@ -220,7 +220,7 @@ export function LabTubeGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** SVG Repo duotone — bandage / first aid / insurance. */
+/** SVG Repo duotone - bandage / first aid / insurance. */
 export function BandageGlyph(props: MedicalGlyphProps) {
   return (
     <Duotone
@@ -239,7 +239,7 @@ export function BandageGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Outline stethoscope — clinical exam. */
+/** Outline stethoscope - clinical exam. */
 export function StethoscopeGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -253,7 +253,7 @@ export function StethoscopeGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Tremor / hand motion — Parkinson's. */
+/** Tremor / hand motion - Parkinson's. */
 export function TremorGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -268,7 +268,7 @@ export function TremorGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Brain with evaluation markers — cognitive assessment. */
+/** Brain with evaluation markers - cognitive assessment. */
 export function CognitiveGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -295,7 +295,7 @@ export function EmgGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Dystonia & movement disorders — spine with joint markers. */
+/** Dystonia & movement disorders - spine with joint markers. */
 export function MovementDisorderGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -310,7 +310,7 @@ export function MovementDisorderGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Epilepsy & seizures — brain with electrical signal. */
+/** Epilepsy & seizures - brain with electrical signal. */
 export function EpilepsyGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -321,7 +321,7 @@ export function EpilepsyGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Peripheral neuropathy — branching nerve network. */
+/** Peripheral neuropathy - branching nerve network. */
 export function NeuropathyGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -342,7 +342,7 @@ export function NeuropathyGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Brain fog & cognitive changes — brain with diffuse haze. */
+/** Brain fog & cognitive changes - brain with diffuse haze. */
 export function BrainFogGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -353,7 +353,7 @@ export function BrainFogGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Memory loss & dementia — brain with connected memory nodes. */
+/** Memory loss & dementia - brain with connected memory nodes. */
 export function MemoryBrainGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -367,7 +367,7 @@ export function MemoryBrainGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Stroke prevention — brain with vessel pathway. */
+/** Stroke prevention - brain with vessel pathway. */
 export function StrokeGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (

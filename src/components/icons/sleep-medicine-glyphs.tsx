@@ -13,7 +13,7 @@ import {
 import type { MedicalGlyphProps } from "./MedicalIcon";
 import { medicalSvgProps } from "./MedicalIcon";
 
-/** Sleep apnea — airway / breathing pulse. */
+/** Sleep apnea - airway / breathing pulse. */
 export function SleepApneaGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -26,7 +26,7 @@ export function SleepApneaGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Insomnia — open eye + moon. */
+/** Insomnia - open eye + moon. */
 export function InsomniaGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -48,7 +48,7 @@ export function SnoringGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Restless legs — motion arcs on limbs. */
+/** Restless legs - motion arcs on limbs. */
 export function RestlessLegsGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -75,7 +75,7 @@ export function CircadianGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Daytime sleepiness — sun + yawn arc. */
+/** Daytime sleepiness - sun + yawn arc. */
 export function DaytimeSleepinessGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (
@@ -87,7 +87,7 @@ export function DaytimeSleepinessGlyph(props: MedicalGlyphProps) {
   );
 }
 
-/** Parasomnia — sleepwalking figure. */
+/** Parasomnia - sleepwalking figure. */
 export function ParasomniaGlyph(props: MedicalGlyphProps) {
   const svg = medicalSvgProps(props);
   return (

@@ -25,7 +25,7 @@ import {
 } from "./svgrepo-health-glyphs";
 import type { MedicalGlyphProps } from "./MedicalIcon";
 
-/** One unique icon per condition — index matches NEUROLOGIST_CONDITIONS.items */
+/** One unique icon per condition - index matches NEUROLOGIST_CONDITIONS.items */
 export const NEUROLOGY_CONDITION_GLYPHS = [
   HeadacheGlyph, // Migraine & chronic headaches
   MemoryBrainGlyph, // Memory loss & dementia
