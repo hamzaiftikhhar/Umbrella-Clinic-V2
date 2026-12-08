@@ -133,7 +133,7 @@ export const highBloodPressurePost: BlogPost = {
     },
     {
       type: "p",
-      text: "Once high blood pressure is confirmed, your doctor may also look for related health issues. This can include a physical exam and lab work — see our guide to blood tests included in a primary care checkup — such as a metabolic panel, cholesterol testing and a urine test, and sometimes an electrocardiogram (ECG/EKG). Umbrella Health's diagnostic testing services list blood work, cholesterol testing, ECG/EKG, Holter monitoring and blood pressure evaluation, which your physician can order when clinically appropriate.",
+      text: "Once high blood pressure is confirmed, your doctor may also look for related health issues. This can include a physical exam and lab work - see our guide to blood tests included in a primary care checkup - such as a metabolic panel, cholesterol testing and a urine test, and sometimes an electrocardiogram (ECG/EKG). Umbrella Health's diagnostic testing services list blood work, cholesterol testing, ECG/EKG, Holter monitoring and blood pressure evaluation, which your physician can order when clinically appropriate.",
       links: [
         {
           label: "blood tests included in a primary care checkup",
