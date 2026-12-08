@@ -1549,6 +1549,184 @@ export function painManagementNycPageSchemaGraph(heroImageUrl: string) {
   };
 }
 
+const PHYSICAL_THERAPY_NYC_SCHEMA_PATH = ROUTES.physicalTherapy;
+
+/** Structured data graph for the Physical Therapy NYC landing page. */
+export function physicalTherapyNycPageSchemaGraph(heroImageUrl: string) {
+  const pageUrl = absoluteUrl(PHYSICAL_THERAPY_NYC_SCHEMA_PATH);
+  const webpageId = `${pageUrl}#webpage`;
+  const pageId = `${pageUrl}#page`;
+  const breadcrumbId = `${pageUrl}#breadcrumb`;
+  const serviceId = `${pageUrl}#service`;
+  const imageId = `${pageUrl}#image`;
+  const faqId = `${pageUrl}#faq`;
+  const audienceId = `${pageUrl}#audience`;
+  const specialtyId = `${pageUrl}#specialty`;
+  const partnerId = `${pageUrl}#partner`;
+  const heroUrl = heroImageUrl.startsWith("http") ? heroImageUrl : absoluteUrl(heroImageUrl);
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "@id": webpageId,
+        url: pageUrl,
+        name: "Physical Therapy NYC | Rehab Partner Care | Umbrella Health",
+        headline: "Physical Therapy NYC",
+        description:
+          "Looking for physical therapy in NYC? Umbrella Health coordinates rehab with Sideline Physical Therapy for back pain, sports injuries, joint recovery, and mobility goals.",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: { "@id": ORGANIZATION_ID },
+        specialty: { "@id": specialtyId },
+        breadcrumb: { "@id": breadcrumbId },
+        primaryImageOfPage: { "@id": imageId },
+        mainEntity: { "@id": serviceId },
+        inLanguage: "en-US",
+      },
+      {
+        "@type": "WebPage",
+        "@id": pageId,
+        url: pageUrl,
+        name: "Physical Therapy NYC | Rehab Partner Care | Umbrella Health",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "#pt-why-heading", "#pt-why-heading + p"],
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": breadcrumbId,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Specialties",
+            item: absoluteUrl("/specialties"),
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Physical Therapy NYC",
+            item: pageUrl,
+          },
+        ],
+      },
+      {
+        "@type": "Service",
+        "@id": serviceId,
+        name: "Physical Therapy NYC",
+        serviceType: "Physical Therapy",
+        description:
+          "Physical therapy coordination in NYC through Umbrella Health and Sideline Physical Therapy for back pain, sports injuries, joint recovery, mobility, and post-injury rehabilitation.",
+        provider: { "@id": CLINIC_SCHEMA_ID },
+        areaServed: { "@type": "City", name: "New York City" },
+        audience: { "@id": audienceId },
+        potentialAction: {
+          "@type": "ReserveAction",
+          target: {
+            "@type": "EntryPoint",
+            urlTemplate: BOOKING_URL,
+            actionPlatform: [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform",
+            ],
+          },
+        },
+        availableChannel: {
+          "@type": "ServiceChannel",
+          serviceUrl: pageUrl,
+          servicePhone: SITE_PHONE_SCHEMA,
+        },
+      },
+      {
+        "@type": "MedicalSpecialty",
+        "@id": specialtyId,
+        name: "Physical Therapy",
+      },
+      {
+        "@type": "PeopleAudience",
+        "@id": audienceId,
+        audienceType:
+          "Adults in New York City seeking physical therapy for pain, injury recovery, sports rehab, and mobility goals",
+      },
+      {
+        "@type": "ImageObject",
+        "@id": imageId,
+        url: heroUrl,
+        contentUrl: heroUrl,
+        caption:
+          "Physical therapy and rehabilitation care coordinated through Umbrella Health in NYC",
+      },
+      {
+        "@type": "Organization",
+        "@id": partnerId,
+        name: "Sideline Physical Therapy",
+        url: "https://www.sidelinept.com",
+        telephone: "+1-718-773-4190",
+        email: "info@sidelinept.com",
+        sameAs: ["https://www.instagram.com/sidelineptny/"],
+        description:
+          "Independent physical therapy practice partnered with Umbrella Health for coordinated rehabilitation care in New York City.",
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": CLINIC_SCHEMA_ID,
+        name: SITE_NAME,
+        url: absoluteUrl("/"),
+        parentOrganization: { "@id": ORGANIZATION_ID },
+        telephone: SITE_PHONE_SCHEMA,
+        address: postalAddressSchema(),
+        geo: geoCoordinatesSchema(),
+        hasMap: CLINIC_GOOGLE_MAPS_URL,
+        ...(clinicOpeningHoursSpecification()
+          ? { openingHoursSpecification: clinicOpeningHoursSpecification() }
+          : {}),
+        medicalSpecialty: [
+          "PrimaryCare",
+          "Neurology",
+          "Cardiology",
+          "SleepMedicine",
+          "PainManagement",
+          "PhysicalTherapy",
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": faqId,
+        mainEntity: faqMainEntity([
+          {
+            q: "Does Umbrella Health offer physical therapy?",
+            a: "Umbrella Health coordinates physical therapy through Sideline Physical Therapy, our trusted rehab partner. Your Umbrella physician evaluates your condition and helps connect you to PT when it fits your plan.",
+          },
+          {
+            q: "Who is Sideline Physical Therapy?",
+            a: "Sideline Physical Therapy is an independent physical therapy practice focused on helping patients move better. Umbrella Health partners with Sideline for rehabilitation that aligns with your medical care.",
+          },
+          {
+            q: "When should I see a physical therapist?",
+            a: "PT may help if pain limits movement, strength is declining, recovery after injury or a procedure is slow, or your doctor recommends rehab as part of treatment.",
+          },
+          {
+            q: "Can physical therapy help back pain and sciatica?",
+            a: "Yes. Physical therapy is often part of care for back pain, sciatica, and related musculoskeletal problems. Your physician decides whether PT, procedures, medicines, or a combination is right for you.",
+          },
+          {
+            q: "Do I need a referral for physical therapy?",
+            a: "It depends on your insurance plan. Some plans allow direct access to PT. Others require a referral. Ask your insurer or our care team before you book.",
+          },
+          {
+            q: "How do I contact Sideline Physical Therapy?",
+            a: "Call (718) 773-4190, email info@sidelinept.com, visit sidelinept.com, or follow @Sidelineptny on Instagram.",
+          },
+        ]),
+      },
+    ],
+  };
+}
+
 const MEDICAL_WEIGHT_LOSS_CLINIC_NYC_SCHEMA_PATH = ROUTES.medicalWeightLoss;
 
 /** Structured data graph for the Medical Weight Loss Clinic NYC landing page. */
@@ -2297,6 +2475,7 @@ const HOME_SERVICE_CATALOG = [
   { name: "Neurology", path: ROUTES.neurology },
   { name: "Sleep Medicine", path: ROUTES.sleepMedicine },
   { name: "Interventional Pain Management", path: ROUTES.painManagement },
+  { name: "Physical Therapy NYC", path: ROUTES.physicalTherapy },
   { name: "Medical Weight Loss", path: ROUTES.medicalWeightLoss },
   { name: "Diagnostic Testing", path: ROUTES.diagnostics },
   { name: "Medical Spa NYC", path: ROUTES.medicalSpa },
