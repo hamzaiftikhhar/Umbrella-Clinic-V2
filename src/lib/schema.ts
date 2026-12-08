@@ -176,7 +176,7 @@ export function webSiteSchema() {
 export const CLINIC_INTRO_VIDEO = {
   name: "Why Patients Choose Umbrella Health in New York",
   description:
-    "Board-certified primary care and specialists in Lower Manhattan — one connected record, in-house diagnostics, and patient-centered care at Umbrella Health NYC.",
+    "Board-certified primary care and specialists in Lower Manhattan - one connected record, in-house diagnostics, and patient-centered care at Umbrella Health NYC.",
   thumbnailUrl: "/images/premium-doctor-portrait.webp",
   uploadDate: "2025-06-01",
 } as const;
@@ -353,7 +353,7 @@ export function physicianProfilePageSchema(physician: Physician, path: string) {
       {
         "@type": "MedicalWebPage",
         "@id": absoluteUrl(path),
-        name: `${physician.name} — ${physician.specialty} | ${SITE_NAME}`,
+        name: `${physician.name} - ${physician.specialty} | ${SITE_NAME}`,
         description: physician.bio,
         url: absoluteUrl(path),
         isPartOf: { "@id": `${SITE_URL}/#website` },
@@ -893,7 +893,7 @@ export function sleepMedicineNycPageSchemaGraph(heroImageUrl: string) {
         contentUrl: heroUrl,
         url: heroUrl,
         caption: "Sleep Medicine Services NYC - Umbrella Health",
-        name: "Sleep medicine services NYC — best sleep clinic near me and sleep disorder center",
+        name: "Sleep medicine services NYC - best sleep clinic near me and sleep disorder center",
         contentLocation: {
           "@type": "Place",
           name: "Umbrella Health",
@@ -1151,7 +1151,7 @@ export function cardiologistNycPageSchemaGraph(heroImageUrl: string) {
         contentUrl: heroUrl,
         url: heroUrl,
         caption: "Cardiologist NYC - Umbrella Health",
-        name: "NYC top Cardiologist — personalized cardiology care at Umbrella Health",
+        name: "NYC top Cardiologist - personalized cardiology care at Umbrella Health",
         contentLocation: {
           "@type": "Place",
           name: "Umbrella Health",
@@ -1428,7 +1428,7 @@ export function painManagementNycPageSchemaGraph(heroImageUrl: string) {
         contentUrl: heroUrl,
         url: heroUrl,
         caption: "Pain Management NYC - Umbrella Health",
-        name: "Pain management doctor — personalized pain treatment at Umbrella Health",
+        name: "Pain management doctor - personalized pain treatment at Umbrella Health",
         contentLocation: {
           "@type": "Place",
           name: "Umbrella Health",
@@ -1658,7 +1658,7 @@ export function physicalTherapyNycPageSchemaGraph(heroImageUrl: string) {
         url: heroUrl,
         contentUrl: heroUrl,
         caption:
-          "Physical therapy and rehabilitation care coordinated through Umbrella Health in NYC",
+          "Physical therapy evaluation for back and spine care coordinated through Umbrella Health in NYC",
       },
       {
         "@type": "Organization",
@@ -1929,7 +1929,7 @@ export function medicalWeightLossClinicNycPageSchemaGraph(heroImageUrl: string) 
         contentUrl: heroUrl,
         url: heroUrl,
         caption: WEIGHT_LOSS_CLINIC_SEO.heroImageAlt,
-        name: "Medical weight loss clinic NYC — physician-supervised weight management",
+        name: "Medical weight loss clinic NYC - physician-supervised weight management",
         contentLocation: {
           "@type": "Place",
           name: "Umbrella Health",
@@ -2139,7 +2139,7 @@ export function diagnosticTestingNycPageSchemaGraph(heroImageUrl: string) {
         contentUrl: heroUrl,
         url: heroUrl,
         caption: DIAGNOSTIC_TESTING_SEO.heroImageAlt,
-        name: "Diagnostic testing NYC — comprehensive medical testing and health screenings",
+        name: "Diagnostic testing NYC - comprehensive medical testing and health screenings",
         contentLocation: {
           "@type": "Place",
           name: "Umbrella Health",
@@ -2355,7 +2355,7 @@ export function medicalSpaNycPageSchemaGraph(heroImageUrl: string) {
         contentUrl: heroUrl,
         url: heroUrl,
         caption: MEDICAL_SPA_SEO.heroImageAlt,
-        name: "Medical Spa NYC — Botox, fillers, and skin rejuvenation",
+        name: "Medical Spa NYC - Botox, fillers, and skin rejuvenation",
         contentLocation: {
           "@type": "Place",
           name: "Umbrella Health",
