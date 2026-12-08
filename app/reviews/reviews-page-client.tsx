@@ -52,7 +52,7 @@ export function ReviewsPageClient() {
                 Real stories from real patients
               </h1>
               <p className="mt-5 max-w-lg text-base font-normal leading-relaxed text-muted-foreground sm:text-lg">
-                What it feels like to receive care at Umbrella Health — primary care, specialists,
+                What it feels like to receive care at Umbrella Health - primary care, specialists,
                 and diagnostics under one roof in Lower Manhattan.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
