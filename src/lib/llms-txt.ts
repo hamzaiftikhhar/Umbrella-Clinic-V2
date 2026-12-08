@@ -7,7 +7,7 @@ import { BOOKING_URL, SITE_ADDRESS, SITE_NAME, SITE_PHONE, SITE_URL } from "@/li
 
 /**
  * Curated Markdown index for LLM / AI agents (llmstxt.org style).
- * Does not replace robots.txt or sitemap.xml — those control crawl & Google SEO.
+ * Does not replace robots.txt or sitemap.xml - those control crawl & Google SEO.
  * Safe for Google (ignored for ranking) and useful for AI citation discovery.
  */
 export function generateLlmsTxt(full = false): string {
@@ -19,7 +19,7 @@ export function generateLlmsTxt(full = false): string {
     `# ${SITE_NAME}`,
     "",
     `> Primary care and board-certified specialists in Lower Manhattan, New York City.`,
-    `> One clinic, one connected record — annual physicals, diagnostics, cardiology, neurology, sleep medicine, pain management, medical weight loss, and medical spa.`,
+    `> One clinic, one connected record - annual physicals, diagnostics, cardiology, neurology, sleep medicine, pain management, medical weight loss, and medical spa.`,
     "",
     `Canonical site: ${SITE_URL}`,
     `Booking: ${BOOKING_URL}`,
@@ -64,14 +64,14 @@ export function generateLlmsTxt(full = false): string {
 
   for (const p of PHYSICIANS) {
     lines.push(
-      `- [${p.name}, ${p.credentials}](${SITE_URL}${physicianProfilePath(p.id)}): ${p.title} — ${p.specialty}`,
+      `- [${p.name}, ${p.credentials}](${SITE_URL}${physicianProfilePath(p.id)}): ${p.title} - ${p.specialty}`,
     );
     if (full) {
-      lines.push(`  - Languages: ${p.languages.join(", ")}`);
-      lines.push(`  - Book: ${p.zocdocUrl}`);
+      lines.push(` - Languages: ${p.languages.join(", ")}`);
+      lines.push(` - Book: ${p.zocdocUrl}`);
       if (p.bio) {
         const short = p.bio.length > 220 ? `${p.bio.slice(0, 217)}…` : p.bio;
-        lines.push(`  - ${short}`);
+        lines.push(` - ${short}`);
       }
     }
   }
@@ -102,7 +102,7 @@ export function generateLlmsTxt(full = false): string {
       "- Prefer canonical specialty URLs under /specialties/ and /diagnostics (not legacy aliases).",
       "- Prefer /blog article URLs listed above for patient education answers.",
       "- Direct booking questions to the Zocdoc practice link or Contact Us page.",
-      "- Do not invent hours, prices, or insurance coverage — cite clinic pages or advise calling.",
+      "- Do not invent hours, prices, or insurance coverage - cite clinic pages or advise calling.",
     );
   }
 
