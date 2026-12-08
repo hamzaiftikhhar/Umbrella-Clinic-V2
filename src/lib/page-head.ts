@@ -63,7 +63,7 @@ export function buildPageSeo({
 
   const metadata: Metadata = {
     // Complete SEO titles (brand already present, or written as "Keyword | Phrase")
-    // must not get the layout template " — Umbrella Health" appended.
+    // must not get the layout template " - Umbrella Health" appended.
     title: title.includes(SITE_NAME) || title.includes(" | ") ? { absolute: title } : title,
     description,
     keywords,
@@ -101,7 +101,7 @@ export function buildPageSeo({
   return { metadata, jsonLd };
 }
 
-/** @deprecated TanStack Start helper — use buildPageSeo for Next.js pages. */
+/** @deprecated TanStack Start helper - use buildPageSeo for Next.js pages. */
 export function pageHead(opts: HeadOpts) {
   const { jsonLd } = buildPageSeo(opts);
   const scripts = jsonLd.map((s) => ({
