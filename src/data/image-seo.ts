@@ -59,7 +59,7 @@ export const IMAGE_ALT = {
     keywords: ["sleep medicine NYC", "sleep study"] as const,
   },
   sleepMedicineHero: {
-    alt: "Restorative sleep after sleep medicine services NYC — best sleep clinic near me",
+    alt: "Restorative sleep after sleep medicine services NYC - best sleep clinic near me",
     keywords: ["sleep medicine services NYC", "best sleep clinic near me"] as const,
   },
   sleepMedicineConsultation: {
@@ -352,6 +352,22 @@ export const IMAGE_ALT = {
   galleryInterior3: {
     alt: "Umbrella Health NYC patient care environment",
     keywords: ["Umbrella Health NYC", "patient care"] as const,
+  },
+  physicalTherapyHero: {
+    alt: "Physical therapy NYC spine evaluation at Umbrella Health",
+    keywords: ["physical therapy NYC", "spine evaluation"] as const,
+  },
+  physicalTherapyManual: {
+    alt: "Manual physical therapy NYC for shoulder and joint recovery",
+    keywords: ["manual physical therapy NYC", "joint recovery"] as const,
+  },
+  physicalTherapyNeck: {
+    alt: "Neck rehab physical therapy NYC coordinated care",
+    keywords: ["neck rehab", "physical therapy NYC"] as const,
+  },
+  physicalTherapyGuided: {
+    alt: "Guided rehab physical therapy NYC movement recovery",
+    keywords: ["guided rehab", "physical therapy NYC"] as const,
   },
 } as const satisfies Record<string, ImageSeoEntry>;
 
