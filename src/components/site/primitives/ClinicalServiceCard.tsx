@@ -30,6 +30,7 @@ export function ClinicalServiceCard({
             src={imageUrl}
             alt={imageAlt ?? `${title} at Umbrella Health NYC`}
             fill
+            unoptimized={imageUrl.includes("/physical-therapy/") || imageUrl.includes("/partners/")}
             className="object-cover transition-transform duration-700 ease-[var(--ease-premium)] group-hover/card:scale-[1.05]"
             sizes="(max-width: 640px) 50vw, 25vw"
           />
