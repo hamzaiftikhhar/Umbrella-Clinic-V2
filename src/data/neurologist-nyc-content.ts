@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/neurologist-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/neurologist-nyc - do not edit without client approval. */
 
 export const NEUROLOGIST_CLINIC_PHONE = "(347) 667-8272";
 
@@ -7,19 +7,19 @@ export const NEUROLOGIST_NYC_SEO = {
   description:
     "Expert NYC neurologists at Umbrella Health treat migraines, memory loss, tremors, neuropathy, and seizures. Schedule an appointment today",
   heroImageAlt:
-    "Neurologist in NYC — best neurologist NYC for brain and nervous system care at Umbrella Health",
+    "Neurologist in NYC - best neurologist NYC for brain and nervous system care at Umbrella Health",
   conditionsImageAlt:
     "Neurologist for tremors NYC and neurologist for dystonia NYC evaluating movement disorders",
   diagnosticsImageAlt:
-    "Neurologist for dementia NYC — EEG, EMG, and advanced neurological diagnostic testing in NYC",
+    "Neurologist for dementia NYC - EEG, EMG, and advanced neurological diagnostic testing in NYC",
   sleepImageAlt:
     "Neurologist for sleep disorders NYC and sleep disorders neurologist NYC at Umbrella Health",
   pediatricImageAlt:
-    "Best pediatric neurologist NYC — expert neurological care at Umbrella Health Lower Manhattan",
+    "Best pediatric neurologist NYC - expert neurological care at Umbrella Health Lower Manhattan",
   dementiaImageAlt:
-    "Neurologist for dementia NYC — memory and cognitive assessment at Umbrella Health",
+    "Neurologist for dementia NYC - memory and cognitive assessment at Umbrella Health",
   locationImageAlt:
-    "Neurologist NYC Queens and all five boroughs — conveniently located in Lower Manhattan",
+    "Neurologist NYC Queens and all five boroughs - conveniently located in Lower Manhattan",
 } as const;
 
 export const NEUROLOGIST_HERO = {
@@ -144,7 +144,7 @@ export const NEUROLOGIST_LOCATION = {
     "Umbrella Health proudly serves patients throughout New York City from our convenient Lower Manhattan location. Whether you're searching for a neurologist in NYC near me or seeking specialized care for migraines, memory loss, tremors, neuropathy, or other neurological conditions, our clinic offers easy access to expert, patient-centered neurology services.",
   listLabel: "We Proudly Serve Patients From:",
   closing:
-    "Whether you live, work, or commute in Manhattan or any of New York City's five boroughs, Umbrella Health makes it easy to access experienced neurologists, advanced neurological diagnostics, and coordinated specialty care—all under one roof.",
+    "Whether you live, work, or commute in Manhattan or any of New York City's five boroughs, Umbrella Health makes it easy to access experienced neurologists, advanced neurological diagnostics, and coordinated specialty care - all under one roof.",
   cta: "Schedule Your Neurology Appointment Today",
 } as const;
 
