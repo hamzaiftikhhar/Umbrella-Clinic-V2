@@ -34,7 +34,7 @@ export const BLOG_SLUGS = {
   epiduralShotForBackPainNyc: "epidural-shot-for-back-pain-nyc",
   chronicBackPainTreatmentNyc: "chronic-back-pain-treatment-nyc",
   nervePainTreatmentNyc: "nerve-pain-treatment-nyc",
-  /** Planned — not published yet. */
+  /** Planned - not published yet. */
   preventiveScreenings: "preventive-health-screenings-for-adults",
   telehealthPrimaryCare: "telehealth-primary-care-nyc",
 } as const;
