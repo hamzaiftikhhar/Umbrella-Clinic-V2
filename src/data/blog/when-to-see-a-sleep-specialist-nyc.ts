@@ -52,7 +52,7 @@ export const whenToSeeASleepSpecialistNycPost: BlogPost = {
       type: "h2",
       heading: "What Does a Sleep Specialist Do?",
       subtitle:
-        "Extra training in sleep medicine — often after neurology, lung care, psychiatry or internal medicine.",
+        "Extra training in sleep medicine - often after neurology, lung care, psychiatry or internal medicine.",
     },
     {
       type: "p",
@@ -99,7 +99,7 @@ export const whenToSeeASleepSpecialistNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When to See a Sleep Specialist: Signs It's Time",
-      subtitle: "You don't need a diagnosis before you book — you need a pattern.",
+      subtitle: "You don't need a diagnosis before you book - you need a pattern.",
     },
     {
       type: "p",
@@ -217,7 +217,7 @@ export const whenToSeeASleepSpecialistNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When Sleepiness Is an Emergency",
-      subtitle: "Most sleep problems aren't emergencies — a few situations are.",
+      subtitle: "Most sleep problems aren't emergencies - a few situations are.",
     },
     {
       type: "p",
@@ -280,11 +280,11 @@ export const whenToSeeASleepSpecialistNycPost: BlogPost = {
         ],
         [
           "Loud snoring with daytime sleepiness or gasping",
-          "Sleep medicine — or primary care for a same-practice referral",
+          "Sleep medicine - or primary care for a same-practice referral",
         ],
         [
           "Nodding off while driving or at work",
-          "Stop driving and get evaluated soon — don't wait it out",
+          "Stop driving and get evaluated soon - don't wait it out",
         ],
       ],
       note: "Your insurance plan may require a referral before a specialty visit.",
