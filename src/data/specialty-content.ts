@@ -15,7 +15,7 @@ export const SPECIALTY_AEO: Record<string, SpecialtyAeoContent> = {
   "primary-care": {
     serviceName: "Primary Care in Lower Manhattan",
     serviceDescription:
-      "Comprehensive primary care and internal medicine for adults in NYC — annual physicals, chronic disease management, same-day sick visits, and coordinated specialists under one roof.",
+      "Comprehensive primary care and internal medicine for adults in NYC - annual physicals, chronic disease management, same-day sick visits, and coordinated specialists under one roof.",
     specialtyKey: "primary-care",
     symptoms: [
       "Fatigue or unexplained weight changes",
@@ -51,7 +51,7 @@ export const SPECIALTY_AEO: Record<string, SpecialtyAeoContent> = {
       },
       {
         q: "Do I need a referral to see a specialist?",
-        a: "No. Umbrella Health specialists — cardiology, neurology, sleep medicine, and pain management — practice in the same building with a shared medical record.",
+        a: "No. Umbrella Health specialists - cardiology, neurology, sleep medicine, and pain management - practice in the same building with a shared medical record.",
       },
     ],
   },
@@ -100,7 +100,7 @@ export const SPECIALTY_AEO: Record<string, SpecialtyAeoContent> = {
   neurology: {
     serviceName: "Neurology in Lower Manhattan",
     serviceDescription:
-      "Board-certified neurology for headaches, neuropathy, cognitive concerns, and complex neurological symptoms — with in-house autonomic testing and coordinated diagnostics.",
+      "Board-certified neurology for headaches, neuropathy, cognitive concerns, and complex neurological symptoms - with in-house autonomic testing and coordinated diagnostics.",
     specialtyKey: "neurology",
     symptoms: [
       "Chronic or severe headaches and migraines",
@@ -112,7 +112,7 @@ export const SPECIALTY_AEO: Record<string, SpecialtyAeoContent> = {
     ],
     whenToSee: {
       title: "When should I see a neurologist?",
-      body: "See a neurologist when symptoms affect your nerves, brain, or spine — persistent headaches, neuropathy, dizziness, cognitive changes, or tremor — especially if primary care imaging or labs haven't explained the cause. Dr. Masrai Williams integrates neurology and sleep medicine at Umbrella Health.",
+      body: "See a neurologist when symptoms affect your nerves, brain, or spine - persistent headaches, neuropathy, dizziness, cognitive changes, or tremor - especially if primary care imaging or labs haven't explained the cause. Dr. Masrai Williams integrates neurology and sleep medicine at Umbrella Health.",
     },
     treatments: [
       "Comprehensive neurological workup",
@@ -142,7 +142,7 @@ export const SPECIALTY_AEO: Record<string, SpecialtyAeoContent> = {
   "sleep-medicine": {
     serviceName: "Sleep Medicine & Home Sleep Studies in NYC",
     serviceDescription:
-      "Home sleep studies and sleep apnea care for busy New Yorkers — diagnose, treat, and track without an overnight lab stay.",
+      "Home sleep studies and sleep apnea care for busy New Yorkers - diagnose, treat, and track without an overnight lab stay.",
     specialtyKey: "sleep-medicine",
     symptoms: [
       "Loud snoring or gasping during sleep",
@@ -169,7 +169,7 @@ export const SPECIALTY_AEO: Record<string, SpecialtyAeoContent> = {
     faqs: [
       {
         q: "How does a home sleep study work?",
-        a: "You wear a diagnostic device for one night at home. Our sleep medicine team reviews the data and delivers a treatment plan — usually within a few business days.",
+        a: "You wear a diagnostic device for one night at home. Our sleep medicine team reviews the data and delivers a treatment plan - usually within a few business days.",
       },
       {
         q: "Can I do a sleep study without staying overnight in a lab?",
@@ -211,7 +211,7 @@ export const SPECIALTY_AEO: Record<string, SpecialtyAeoContent> = {
     faqs: [
       {
         q: "What is interventional pain management?",
-        a: "Interventional pain management uses image-guided injections, nerve blocks, and minimally invasive procedures to treat chronic pain at its source — combined with medical management and physical therapy recommendations.",
+        a: "Interventional pain management uses image-guided injections, nerve blocks, and minimally invasive procedures to treat chronic pain at its source - combined with medical management and physical therapy recommendations.",
       },
       {
         q: "Do I need a referral for pain management?",
