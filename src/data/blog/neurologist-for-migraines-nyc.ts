@@ -74,7 +74,7 @@ export const neurologistForMigrainesNycPost: BlogPost = {
     {
       type: "h2",
       heading: "Signs You Should See a Neurologist for Migraines",
-      subtitle: "Primary care can treat many headaches — a neurologist adds deeper expertise.",
+      subtitle: "Primary care can treat many headaches - a neurologist adds deeper expertise.",
     },
     {
       type: "p",
@@ -116,7 +116,7 @@ export const neurologistForMigrainesNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When a Headache Is an Emergency",
-      subtitle: "Some headaches can't wait for a booking — call 911.",
+      subtitle: "Some headaches can't wait for a booking - call 911.",
     },
     { type: "p", text: "Call 911 or go to the ER right away if you have:" },
     {
