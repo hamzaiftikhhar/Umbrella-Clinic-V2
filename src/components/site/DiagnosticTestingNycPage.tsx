@@ -63,7 +63,7 @@ function RelatedLink({
 export function DiagnosticTestingNycPage() {
   return (
     <main className="overflow-x-clip">
-      {/* Hero — full-bleed visual plane */}
+      {/* Hero - full-bleed visual plane */}
       <section className="relative min-h-[min(92vh,900px)] overflow-hidden bg-background pt-24 sm:pt-28">
         <GeoImage
           src={IMG.diagnosticTestingHero}
@@ -125,7 +125,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Services — bento mosaic */}
+      {/* Services - bento mosaic */}
       <section className="section-py bg-background" aria-labelledby="services-heading">
         <Container size="lg">
           <div className="max-w-3xl">
@@ -173,7 +173,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Lab — cinematic horizontal band */}
+      {/* Lab - cinematic horizontal band */}
       <section className="relative overflow-hidden" aria-labelledby="lab-heading">
         <div className="relative min-h-[420px] lg:min-h-[520px]">
           <GeoImage
@@ -212,7 +212,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Cardiovascular — editorial split with wide image */}
+      {/* Cardiovascular - editorial split with wide image */}
       <section className="section-py bg-[color:var(--cream)]/40" aria-labelledby="cardio-heading">
         <Container size="lg">
           <div className="overflow-hidden rounded-[1.75rem] border border-border/50 bg-card shadow-[var(--shadow-card)]">
@@ -264,7 +264,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Neurological — centered rail, no photo (unique) */}
+      {/* Neurological - centered rail, no photo (unique) */}
       <section className="section-py bg-background" aria-labelledby="neuro-heading">
         <Container size="md">
           <div className="text-center">
@@ -307,7 +307,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Sleep — inset media + soft panel */}
+      {/* Sleep - inset media + soft panel */}
       <section className="section-py bg-[color:var(--cream)]/50" aria-labelledby="sleep-heading">
         <Container size="lg">
           <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
@@ -357,7 +357,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Pain — magazine layout */}
+      {/* Pain - magazine layout */}
       <section className="section-py bg-background" aria-labelledby="pain-heading">
         <Container size="lg">
           <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
@@ -405,7 +405,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Preventive — asymmetric with analysis image */}
+      {/* Preventive - asymmetric with analysis image */}
       <section
         className="section-py bg-[color:var(--cream)]/40"
         aria-labelledby="preventive-heading"
@@ -453,7 +453,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Why — horizontal scroll of reasons + lab analysis visual accent */}
+      {/* Why - horizontal scroll of reasons + lab analysis visual accent */}
       <section className="section-py bg-background" aria-labelledby="why-heading">
         <Container size="lg">
           <div className="grid items-start gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
@@ -502,7 +502,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Areas — dense chip map */}
+      {/* Areas - dense chip map */}
       <section className="section-py bg-[color:var(--cream)]/50" aria-labelledby="areas-heading">
         <Container size="lg">
           <div className="mx-auto max-w-3xl text-center">
@@ -536,7 +536,7 @@ export function DiagnosticTestingNycPage() {
         </Container>
       </section>
 
-      {/* Expect — numbered process, no image repeat */}
+      {/* Expect - numbered process, no image repeat */}
       <section className="section-py bg-background" aria-labelledby="expect-heading">
         <Container size="lg">
           <div className="mx-auto max-w-3xl">
