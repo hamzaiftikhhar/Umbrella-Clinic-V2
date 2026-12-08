@@ -1,4 +1,5 @@
-import { ArrowUpRight, Instagram, Mail, Phone } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Instagram, Mail, Phone } from "lucide-react";
+import { Link } from "@/components/AppLink";
 import { Container } from "./primitives/Container";
 import { GeoImage } from "./primitives/GeoImage";
 import { CARE_PARTNERS, type CarePartner } from "@/data/care-partners";
@@ -128,11 +129,15 @@ export function CarePartnerSection({
   eyebrow = "Care network",
   heading = "Physical therapy, coordinated with your care",
   intro = "Pain and recovery often need more than one discipline. We partner with trusted specialists so your plan can include skilled rehabilitation when it’s the right next step.",
+  specialtyHref,
+  specialtyLabel = "View Physical Therapy NYC",
 }: {
   partners?: CarePartner[];
   eyebrow?: string;
   heading?: string;
   intro?: string;
+  specialtyHref?: string;
+  specialtyLabel?: string;
 }) {
   if (!partners.length) return null;
 
@@ -154,6 +159,15 @@ export function CarePartnerSection({
             {heading}
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">{intro}</p>
+          {specialtyHref ? (
+            <Link
+              href={specialtyHref}
+              className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
+            >
+              {specialtyLabel}
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          ) : null}
         </div>
 
         <div className="mt-10 space-y-8 sm:mt-12">
