@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/medical-spa-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/medical-spa-nyc - do not edit without client approval. */
 
 export const MEDICAL_SPA_PHONE = "(347) 667-8272";
 export const MEDICAL_SPA_ADDRESS = "32 W 14th Street, New York, NY 10011";
