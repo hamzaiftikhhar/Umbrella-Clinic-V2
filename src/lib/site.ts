@@ -3,12 +3,12 @@ export const BOOKING_URL =
 
 export const SITE_NAME = "Umbrella Health";
 export const SITE_TAGLINE = "Modern medicine, measured.";
-/** Canonical clinic contact — matches Primary Care / Neurologist SEO schemas. */
+/** Canonical clinic contact - matches Primary Care / Neurologist SEO schemas. */
 export const SITE_PHONE = "(347) 667-8272";
 export const SITE_EMAIL = "info@myumbrellahealth.com";
 export const SITE_ADDRESS = "32 West 14th Street, New York, NY 10011";
 
-/** Official clinic social profiles — used in schema and footer. */
+/** Official clinic social profiles - used in schema and footer. */
 export const CLINIC_SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/profile.php?id=61590819788355",
   instagram: "https://www.instagram.com/umbrellahealth.nyc/",
@@ -21,7 +21,7 @@ export const CLINIC_SOCIAL_SAME_AS = [
   CLINIC_SOCIAL_LINKS.tiktok,
 ] as const;
 
-/** Google Maps place for Umbrella Health — 32 West 14th Street, NYC. */
+/** Google Maps place for Umbrella Health - 32 West 14th Street, NYC. */
 export const CLINIC_GOOGLE_MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Umbrella+Health+32+West+14th+Street+New+York+NY+10011";
 
@@ -35,7 +35,7 @@ export const CLINIC_MAP_EMBED_URL =
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://www.myumbrellahealth.com";
 
-/** Synapse production app — iframe via getSynapseEmbedSrc() in @/lib/synapse. */
+/** Synapse production app - iframe via getSynapseEmbedSrc() in @/lib/synapse. */
 export const SYNAPSE_APP_URL =
   process.env.NEXT_PUBLIC_SYNAPSE_APP_URL?.replace(/\/$/, "") ??
   "https://synapse-hamzaiftikhhar.vercel.app";
