@@ -12,9 +12,9 @@ import { PHYSICIANS } from "@/data/physicians";
 import { physiciansSchema } from "@/lib/schema";
 
 const seo = buildPageSeo({
-  title: "Our Team — Umbrella Health NYC",
+  title: "Our Team - Umbrella Health NYC",
   description:
-    "Meet the board-certified physicians at Umbrella Health — a multispecialty team delivering coordinated primary care and specialty medicine in Lower Manhattan, NYC.",
+    "Meet the board-certified physicians at Umbrella Health - a multispecialty team delivering coordinated primary care and specialty medicine in Lower Manhattan, NYC.",
   path: "/our-team",
   crumbs: [{ label: "Home", to: "/" }, { label: "Our Team" }],
   geo: true,
@@ -59,7 +59,7 @@ function Page() {
                 Meet the physicians behind your care
               </h1>
               <p className="mt-6 max-w-xl text-base font-normal leading-[1.75] text-muted-foreground sm:text-lg">
-                A multispecialty team practicing from one connected record — so primary care,
+                A multispecialty team practicing from one connected record - so primary care,
                 specialists, and diagnostics move together, not in silos.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-3">

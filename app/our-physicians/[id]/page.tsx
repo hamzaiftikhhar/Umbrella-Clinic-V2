@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const path = physicianProfilePath(id);
   const seo = buildPageSeo({
-    title: `${physician.name}, ${physician.credentials} — ${physician.title} NYC`,
+    title: `${physician.name}, ${physician.credentials} - ${physician.title} NYC`,
     description: `Book ${physician.name}, ${physician.title.toLowerCase()} at Umbrella Health in Lower Manhattan. ${physician.bio.slice(0, 140)}…`,
     path,
     geo: true,
