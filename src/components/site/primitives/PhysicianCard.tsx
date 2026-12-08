@@ -24,7 +24,7 @@ type PhysicianCardProps = Pick<
 };
 
 /**
- * Premium provider card — portrait with a floating social pill overlapping the
+ * Premium provider card - portrait with a floating social pill overlapping the
  * bottom edge, and the name + specialty set beneath on the page canvas.
  */
 export function PhysicianCard({

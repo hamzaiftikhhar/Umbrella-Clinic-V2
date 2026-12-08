@@ -22,7 +22,7 @@ const GALLERY_IMAGES = [
   { src: IMG.galleryInterior3, altKey: "galleryInterior3" as const },
 ] as const;
 
-/** Homepage “Our space” — approved carousel layout with clinic photography */
+/** Homepage “Our space” - approved carousel layout with clinic photography */
 export function GalleryBanner() {
   const plugin = useRef(Autoplay({ delay: 4000, stopOnInteraction: true }));
 
