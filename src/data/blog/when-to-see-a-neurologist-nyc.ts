@@ -55,7 +55,7 @@ export const whenToSeeANeurologistNycPost: BlogPost = {
     {
       type: "h2",
       heading: "What Does a Neurologist Do?",
-      subtitle: "Brain, spine, nerves and muscles — evaluated without surgery in most cases.",
+      subtitle: "Brain, spine, nerves and muscles - evaluated without surgery in most cases.",
     },
     {
       type: "p",
@@ -82,7 +82,7 @@ export const whenToSeeANeurologistNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When to See a Neurologist: Signs It May Be Time",
-      subtitle: "You don't need a perfect description — you need a pattern.",
+      subtitle: "You don't need a perfect description - you need a pattern.",
     },
     {
       type: "p",
@@ -176,7 +176,7 @@ export const whenToSeeANeurologistNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When It's an Emergency, Not an Appointment",
-      subtitle: "Some symptoms can't wait for a booking — call 911.",
+      subtitle: "Some symptoms can't wait for a booking - call 911.",
     },
     {
       type: "p",
@@ -294,14 +294,14 @@ export const whenToSeeANeurologistNycPost: BlogPost = {
       type: "table",
       headers: ["Situation", "Usually start here"],
       rows: [
-        ["New mild symptoms, unclear cause", "Primary care — history, exam and basic labs first"],
+        ["New mild symptoms, unclear cause", "Primary care - history, exam and basic labs first"],
         [
           "Known neurological issue that changed",
-          "Neurology — or ask primary care for a same-practice referral",
+          "Neurology - or ask primary care for a same-practice referral",
         ],
         [
           "Sudden face droop, weakness, speech or vision loss",
-          "Call 911 — emergency care, not a routine booking",
+          "Call 911 - emergency care, not a routine booking",
         ],
       ],
       note: "Your insurance plan may require a referral before a specialty visit.",
@@ -371,7 +371,7 @@ export const whenToSeeANeurologistNycPost: BlogPost = {
           "It stops you from working, driving or sleeping",
         ],
       ],
-      note: "If something feels off for more than a couple of weeks, book a visit. Trust your gut — you know your body best.",
+      note: "If something feels off for more than a couple of weeks, book a visit. Trust your gut - you know your body best.",
     },
 
     {
