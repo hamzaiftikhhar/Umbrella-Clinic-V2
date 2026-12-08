@@ -730,7 +730,12 @@ export function PainManagementNycPage() {
       )}
 
       {/* 6. Care partners — physical therapy */}
-      <CarePartnerSection />
+      <CarePartnerSection
+        eyebrow="Physical therapy specialty"
+        heading="Rehab coordinated with your pain plan"
+        intro="When movement care belongs in your treatment plan, we coordinate with Sideline Physical Therapy — an independent rehab partner aligned with your Umbrella Health care."
+        specialtyHref={ROUTES.physicalTherapy}
+      />
 
       {/* 7. Final CTA */}
       <section className="section-py border-t border-border/50 bg-[color:var(--cream)]">
