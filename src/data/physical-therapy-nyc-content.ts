@@ -5,7 +5,10 @@ export const PT_NYC_SEO = {
   description:
     "Looking for physical therapy in NYC? Umbrella Health coordinates rehab with Sideline Physical Therapy for back pain, sports injuries, joint recovery, and mobility goals.",
   heroImageAlt:
-    "Physical therapy and rehabilitation care coordinated through Umbrella Health in NYC",
+    "Physical therapy evaluation for back and spine care coordinated through Umbrella Health in NYC",
+  manualImageAlt: "Hands-on physical therapy for shoulder and joint recovery in New York City",
+  neckImageAlt: "Physical therapist guiding neck and mobility rehab for an NYC patient",
+  guidedImageAlt: "Guided physical therapy and strength rehab session for movement recovery",
 } as const;
 
 export const PT_NYC_KEYWORDS = [
@@ -24,7 +27,7 @@ export const PT_NYC_KEYWORDS = [
 export const PT_HERO = {
   h1: "Physical Therapy NYC | Move Better With Coordinated Rehab Care",
   quickAnswer:
-    "Physical therapy helps restore movement, strength, and function after injury, surgery, or ongoing pain. At Umbrella Health, physicians evaluate your condition and coordinate rehabilitation with Sideline Physical Therapy — our trusted PT partner — so medical care and movement care stay aligned.",
+    "Physical therapy helps restore movement, strength, and function after injury, surgery, or ongoing pain. At Umbrella Health, physicians evaluate your condition and coordinate rehabilitation with Sideline Physical Therapy - our trusted PT partner - so medical care and movement care stay aligned.",
   paragraph:
     "Patients across Lower Manhattan and New York City come to Umbrella Health for pain management, primary care, neurology, and sports-related concerns. When rehabilitation is part of the plan, we connect you with Sideline Physical Therapy for hands-on physical therapy focused on mobility, recovery, and lasting function.",
   bookCta: "Talk With Our Care Team",
@@ -125,8 +128,10 @@ export const PT_NYC_FAQS = [
 
 export const PT_FINAL_CTA = {
   heading: "Ready to add physical therapy to your plan?",
-  paragraph:
-    "Start with Umbrella Health for evaluation and care coordination, or reach Sideline Physical Therapy directly for rehab services.",
-  bookCta: "Book With Umbrella Health",
-  partnerCta: "Contact Sideline Physical Therapy",
+  paragraph1:
+    "Start with Umbrella Health for evaluation and care coordination so your medical plan and rehab goals stay aligned.",
+  paragraph2:
+    "Prefer to reach our rehab partner directly? Sideline Physical Therapy can help with hands-on physical therapy when movement care is the next step.",
+  bookCta: "Book appointment",
+  callCta: "Call (347) 667-8272",
 } as const;
