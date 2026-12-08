@@ -81,6 +81,15 @@ export const CLINICAL_SERVICES: ClinicalService[] = [
     healthIcon: "pain",
   },
   {
+    label: "Physical Therapy NYC",
+    href: ROUTES.physicalTherapy,
+    summary: "Coordinated rehab with Sideline Physical Therapy for mobility and recovery.",
+    description:
+      "Restore movement and strength with physical therapy coordinated through Umbrella Health and Sideline Physical Therapy for pain, injury, and performance goals.",
+    imageUrl: IMG.physicalTherapyHero,
+    healthIcon: "bandage",
+  },
+  {
     label: "Medical Spa NYC",
     href: ROUTES.medicalSpa,
     summary: "Physician-guided aesthetic treatments and skin rejuvenation.",
