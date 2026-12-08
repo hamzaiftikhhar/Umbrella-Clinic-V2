@@ -135,7 +135,7 @@ export function MedicalWeightLossClinicNycPage() {
         </Container>
       </section>
 
-      {/* Why choose — landscape consultation visual */}
+      {/* Why choose - landscape consultation visual */}
       <section className="section-py bg-background" aria-labelledby="why-heading">
         <Container size="lg">
           <div className="overflow-hidden rounded-[1.75rem] border border-border/50 bg-card shadow-[var(--shadow-card)]">
@@ -352,7 +352,7 @@ export function MedicalWeightLossClinicNycPage() {
         </Container>
       </section>
 
-      {/* Long-term health — lifestyle band */}
+      {/* Long-term health - lifestyle band */}
       <section className="relative overflow-hidden" aria-labelledby="longterm-heading">
         <div className="relative min-h-[380px] lg:min-h-[460px]">
           <GeoImage
@@ -465,7 +465,7 @@ export function MedicalWeightLossClinicNycPage() {
         </Container>
       </section>
 
-      {/* vs dieting — editorial split with consultation image */}
+      {/* vs dieting - editorial split with consultation image */}
       <section className="section-py bg-background" aria-labelledby="vs-diet-heading">
         <Container size="lg">
           <div className="overflow-hidden rounded-[1.75rem] border border-border/50 bg-card shadow-[var(--shadow-card)]">
