@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/diagnostic-testing-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/diagnostic-testing-nyc - do not edit without client approval. */
 
 export const DIAGNOSTIC_TESTING_PHONE = "(347) 667-8272";
 export const DIAGNOSTIC_TESTING_ADDRESS = "32 W 14th Street, New York, NY 10011";
