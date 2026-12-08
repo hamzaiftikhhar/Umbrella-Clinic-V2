@@ -7,6 +7,7 @@ export const ROUTES = {
   neurology: "/specialties/neurologist-nyc",
   sleepMedicine: "/specialties/sleep-medicine-services-nyc",
   painManagement: "/specialties/pain-management-nyc",
+  physicalTherapy: "/specialties/physical-therapy-nyc",
   medicalWeightLoss: "/specialties/medical-weight-loss-clinic-nyc",
   diagnostics: "/diagnostics",
   medicalSpa: "/specialties/medical-spa-nyc",
@@ -26,6 +27,7 @@ export const INDEXABLE_ARCHITECTURE_PATHS = [
   ROUTES.neurology,
   ROUTES.sleepMedicine,
   ROUTES.painManagement,
+  ROUTES.physicalTherapy,
   ROUTES.medicalWeightLoss,
   ROUTES.diagnostics,
   ROUTES.medicalSpa,
@@ -43,6 +45,7 @@ export const SPECIALTY_NAV_ITEMS = [
   { label: "Neurology", to: ROUTES.neurology },
   { label: "Sleep Medicine", to: ROUTES.sleepMedicine },
   { label: "Interventional Pain Management", to: ROUTES.painManagement },
+  { label: "Physical Therapy NYC", to: ROUTES.physicalTherapy },
   { label: "Medical Weight Loss NYC", to: ROUTES.medicalWeightLoss },
 ] as const;
 
