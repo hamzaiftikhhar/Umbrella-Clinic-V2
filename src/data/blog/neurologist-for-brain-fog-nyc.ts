@@ -60,7 +60,7 @@ export const neurologistForBrainFogNycPost: BlogPost = {
     {
       type: "h2",
       heading: "Common Causes of Brain Fog",
-      subtitle: "Causes often stack up — you may have more than one at a time.",
+      subtitle: "Causes often stack up - you may have more than one at a time.",
     },
     { type: "h3", heading: "Sleep Problems" },
     {
@@ -155,7 +155,7 @@ export const neurologistForBrainFogNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When Brain Fog Is an Emergency",
-      subtitle: "Some symptoms can't wait for a booking — call 911.",
+      subtitle: "Some symptoms can't wait for a booking - call 911.",
     },
     { type: "p", text: "Call 911 right away if foggy thinking comes on suddenly with:" },
     {
