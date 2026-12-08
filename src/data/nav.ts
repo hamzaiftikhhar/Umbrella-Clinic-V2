@@ -41,10 +41,6 @@ export const FOOTER_COLUMNS = [
       { label: "Blog", to: ROUTES.blog },
       { label: "Patient Reviews", to: ROUTES.patientReviews },
       { label: "Contact Us", to: ROUTES.contactUs },
-      {
-        label: "Physical Therapy Partner",
-        to: `${ROUTES.painManagement}#care-partners`,
-      },
     ],
   },
 ] as const;
