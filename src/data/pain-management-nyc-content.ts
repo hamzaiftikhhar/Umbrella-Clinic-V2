@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/pain-management-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/pain-management-nyc - do not edit without client approval. */
 
 export const PAIN_CLINIC_PHONE = "(347) 667-8272";
 
