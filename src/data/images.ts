@@ -1,4 +1,4 @@
-// Curated imagery for Umbrella Health — local WebP + Unsplash WebP delivery.
+// Curated imagery for Umbrella Health - local WebP + Unsplash WebP delivery.
 const u = (id: string, w = 1600) =>
   `https://images.unsplash.com/${id}?auto=format&fm=webp&fit=crop&w=${w}&q=80`;
 
@@ -13,15 +13,15 @@ export const IMG = {
   lab: "/images/diagnostic-testing-laboratory-blood-work.webp",
   ultrasound: u("photo-1579154204601-01588f351e67", 1400),
   sleepStudy: u("photo-1520206183501-b80df61043c2", 1400),
-  /** Premium sleep outcome — peaceful rest (Sleep Medicine hero) */
+  /** Premium sleep outcome - peaceful rest (Sleep Medicine hero) */
   sleepMedicineHero: "/images/sleep-medicine-hero.webp",
-  /** Premium sleep consult — female clinician with patient & iPad in clinic */
+  /** Premium sleep consult - female clinician with patient & iPad in clinic */
   sleepMedicineConsultation: "/images/sleep-medicine-consultation.webp",
   /** Cardiology NYC hero */
   cardiologyHero: "/images/cardiology/hero.webp",
   /** Professional cardiology consultation hero */
   cardiologyProfessionalHero: "/images/cardiology/hero-professional.webp",
-  /** Anatomical heart model — cardiology hero & homepage card */
+  /** Anatomical heart model - cardiology hero & homepage card */
   cardiologyHeartModel: u("photo-1530026405186-ed1f139313f8", 1800),
   /** Cardiologist reviewing ECG results with a patient */
   cardiologyServicesEcg: "/images/cardiology/services-ecg.webp",
@@ -32,11 +32,11 @@ export const IMG = {
   siriSpherePoster: "/images/siri-sphere-poster.webp",
   microscope: u("photo-1582719471384-894fbb16e074", 1400),
 
-  /** Clinical service cards — homepage grid (local WebP + geo metadata) */
+  /** Clinical service cards - homepage grid (local WebP + geo metadata) */
   primaryCareHero: "/images/primary-care-nyc.webp",
-  /** 3D brain model — neurology hero & homepage grid */
+  /** 3D brain model - neurology hero & homepage grid */
   neurologyHero: u("photo-1559757175-0eb30cd8c063", 1800),
-  /** 3D brain model — conditions feature */
+  /** 3D brain model - conditions feature */
   neurologyBrainModel: u("photo-1559757175-0eb30cd8c063", 1600),
   /** Advanced lab diagnostics */
   neurologyDiagnostics: u("photo-1579154204601-01588f351e67", 1600),
@@ -46,9 +46,9 @@ export const IMG = {
   neurologyImagingSuite: u("photo-1582719471384-894fbb16e074", 1600),
   /** Cognitive assessment & memory care */
   neurologyMemoryCare: u("photo-1454165804606-c3d57bc86b40", 1600),
-  /** Homepage specialty card — interventional pain */
+  /** Homepage specialty card - interventional pain */
   painManagementHero: "/images/interventional-pain-management.webp",
-  /** Pain Management NYC — physician consultation hero */
+  /** Pain Management NYC - physician consultation hero */
   painManagementProfessionalHero: "/images/pain-management-consult.webp",
   /** Interventional / procedure suite */
   painManagementProcedure: "/images/pain-management/spine.webp",
@@ -56,31 +56,31 @@ export const IMG = {
   painManagementClinicCare: "/images/pain-management/clinic-care.webp",
   /** Exam / evaluation context */
   painManagementExam: "/images/pain-management/exam.webp",
-  /** Active, pain-free lifestyle — hero accent */
+  /** Active, pain-free lifestyle - hero accent */
   painManagementCareTeam: "/images/pain-management/care-team.webp",
-  /** Homepage specialty card — medical spa */
+  /** Homepage specialty card - medical spa */
   medicalSpaHero: "/images/medical-spa-nyc-hero.webp",
-  /** Medical spa NYC — premium hero */
+  /** Medical spa NYC - premium hero */
   medicalSpaNycHero: "/images/medical-spa-nyc-hero.webp",
-  /** Medical spa — facial consultation / aesthetics */
+  /** Medical spa - facial consultation / aesthetics */
   medicalSpaFacialConsult: "/images/medical-spa-facial-consultation.webp",
-  /** Medical spa — facial mask treatment */
+  /** Medical spa - facial mask treatment */
   medicalSpaFacial: "/images/medical-spa-facial-mask-treatment.webp",
-  /** Medical spa — microneedling close-up */
+  /** Medical spa - microneedling close-up */
   medicalSpaMicroneedling: "/images/medical-spa-microneedling-treatment.webp",
-  /** Medical spa — facial mask application */
+  /** Medical spa - facial mask application */
   medicalSpaFacialMask: "/images/medical-spa-facial-mask-treatment.webp",
 
   // Local WebP assets (public/images)
   drRajat: "/images/dr-rajat-lamington-primary-care-nyc.webp",
-  /** Dr. Bhavana Sunkara — primary care physician portrait */
+  /** Dr. Bhavana Sunkara - primary care physician portrait */
   drBhavanaSunkara: "/images/dr-bhavana-sunkara-primary-care-nyc.webp",
   premiumDoctorPortrait: "/images/dr-rajat-lamington-primary-care-nyc.webp",
   clinicExterior: "/images/street-view.webp",
   clinicInterior:
     "/images/APNQkAG2VC7P3b3M7-u1nk5TVqiBrhB-Jb-5gMl7-7wE-NF0Kcu7wYmgGbcKNfvO6wNuHyqWjKZXLFcLcvM0DbAWHqx-CAt3pFKtN5_lavgX1uEgq4VCtVczKo-eZe09-F_0mwaJxsD03Qw3890-h2918-k-no.webp",
 
-  // People — founding physician photo stands in for placeholder portraits
+  // People - founding physician photo stands in for placeholder portraits
   founder: "/images/dr-rajat-lamington-primary-care-nyc.webp",
   founderAlt: "/images/dr-rajat-lamington-primary-care-nyc.webp",
   doctorWoman1: "/images/dr-rajat-lamington-primary-care-nyc.webp",
@@ -100,41 +100,45 @@ export const IMG = {
   glp1Hero: "/images/medical-weight-loss-clinic-hero.webp",
   /** Medical weight loss service page */
   medicalWeightLossConsult: "/images/medical-weight-loss-consult.webp",
-  /** Medical weight loss clinic NYC — premium hero */
+  /** Medical weight loss clinic NYC - premium hero */
   medicalWeightLossClinicHero: "/images/medical-weight-loss-clinic-hero.webp",
-  /** Medical weight loss — nutrition & lifestyle guidance */
+  /** Medical weight loss - nutrition & lifestyle guidance */
   medicalWeightLossNutrition: "/images/medical-weight-loss-nutrition-guidance.webp",
-  /** Medical weight loss — hydration & lifestyle */
+  /** Medical weight loss - hydration & lifestyle */
   medicalWeightLossHydration: "/images/medical-weight-loss-hydration-lifestyle.webp",
-  /** Medical weight loss — healthy eating lifestyle */
+  /** Medical weight loss - healthy eating lifestyle */
   medicalWeightLossHealthyEating: "/images/medical-weight-loss-healthy-eating.webp",
-  /** Medical weight loss — physician nutrition consultation */
+  /** Medical weight loss - physician nutrition consultation */
   medicalWeightLossNutritionConsult: "/images/medical-weight-loss-nutrition-consultation.webp",
-  /** Medical weight loss — physician patient consultation */
+  /** Medical weight loss - physician patient consultation */
   medicalWeightLossPhysicianConsult: "/images/medical-weight-loss-physician-consultation.webp",
-  /** Medical weight loss — before & after results */
+  /** Medical weight loss - before & after results */
   medicalWeightLossBeforeAfter: "/images/medical-weight-loss-before-after-results.webp",
   /** Doctor–patient consultation (versatile across specialties) */
   doctorConsultationPhysio: "/images/doctor-consultation-physio.webp",
-  /** Physical Therapy NYC — specialty hero / card */
-  physicalTherapyHero: "/images/pain-management/physio.webp",
-  /** Physical Therapy NYC — consultation alternate */
-  physicalTherapyConsult: "/images/doctor-consultation-physio.webp",
-  /** Diagnostic Testing NYC — premium hero */
+  /** Physical Therapy NYC - specialty hero / card (Pexels) */
+  physicalTherapyHero: "/images/physical-therapy/hero.webp",
+  /** Physical Therapy NYC - manual therapy */
+  physicalTherapyManual: "/images/physical-therapy/manual-therapy.webp",
+  /** Physical Therapy NYC - neck / cervical rehab */
+  physicalTherapyNeck: "/images/physical-therapy/neck-rehab.webp",
+  /** Physical Therapy NYC - guided rehab session */
+  physicalTherapyGuided: "/images/physical-therapy/guided-rehab.webp",
+  /** Diagnostic Testing NYC - premium hero */
   diagnosticTestingHero: "/images/diagnostic-testing-nyc-hero.webp",
-  /** Diagnostic Testing — laboratory & blood work */
+  /** Diagnostic Testing - laboratory & blood work */
   diagnosticTestingLabBlood: "/images/diagnostic-testing-laboratory-blood-work.webp",
-  /** Diagnostic Testing — genetic / in vitro lab analysis */
+  /** Diagnostic Testing - genetic / in vitro lab analysis */
   diagnosticTestingGeneticLab: "/images/diagnostic-testing-genetic-lab.webp",
-  /** Diagnostic Testing — cardiovascular evaluation */
+  /** Diagnostic Testing - cardiovascular evaluation */
   diagnosticTestingCardiovascular: "/images/diagnostic-testing-cardiovascular.webp",
-  /** Diagnostic Testing — pain / musculoskeletal evaluation */
+  /** Diagnostic Testing - pain / musculoskeletal evaluation */
   diagnosticTestingPainEval: "/images/diagnostic-testing-pain-evaluation.webp",
-  /** Diagnostic Testing — specimen scan / STD & lab workflow */
+  /** Diagnostic Testing - specimen scan / STD & lab workflow */
   diagnosticTestingSpecimenScan: "/images/diagnostic-testing-lab-specimen-scan.webp",
-  /** Diagnostic Testing — preventive health screening */
+  /** Diagnostic Testing - preventive health screening */
   diagnosticTestingPreventive: "/images/diagnostic-testing-preventive-screening.webp",
-  /** Diagnostic Testing — lab analysis / pipette */
+  /** Diagnostic Testing - lab analysis / pipette */
   diagnosticTestingLabAnalysis: "/images/diagnostic-testing-lab-analysis.webp",
   longevityHero: u("photo-1571902943202-507ec2618e8f", 1600),
   patientHappy: u("photo-1582719508461-905c673771fd", 1600),
@@ -157,11 +161,11 @@ export const IMG = {
   homepageDoctorHero: "/images/dr-rajat-lamington-hero-section-nyc.webp",
   /** Doctor–patient consultation (patient outcomes) */
   doctorConsultation: u("photo-1631815588090-d4bfec5b1ccb", 1800),
-  /** Patient reviews / 92% outcomes — satisfied patient consultation */
+  /** Patient reviews / 92% outcomes - satisfied patient consultation */
   patientReviewsHero: "/images/patient-reviews-hero.webp",
-  /** Insurance accepted — coverage celebration hero */
+  /** Insurance accepted - coverage celebration hero */
   insuranceAcceptedHero: "/images/insurance-accepted-hero.webp",
-  /** Contact page — clinic interior */
+  /** Contact page - clinic interior */
   clinicReceptionContact: "/images/clinic-reception-contact.webp",
   logoMark: "/images/logo-mark.webp",
   combinationMark: "/images/combination-mark.webp",
