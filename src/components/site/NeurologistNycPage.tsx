@@ -298,7 +298,7 @@ export function NeurologistNycPage() {
         </Container>
       </section>
 
-      {/* Conditions — bento showcase */}
+      {/* Conditions - bento showcase */}
       <section className="section-py bg-background" aria-labelledby="conditions-heading">
         <Container size="lg">
           <Fade>
@@ -353,7 +353,7 @@ export function NeurologistNycPage() {
         </Container>
       </section>
 
-      {/* Diagnostics — pathway timeline + feature panels */}
+      {/* Diagnostics - pathway timeline + feature panels */}
       <section
         className="section-py relative overflow-hidden border-y border-border/50 bg-[color:var(--secondary)]/40"
         aria-labelledby="diagnostics-heading"
@@ -484,7 +484,7 @@ export function NeurologistNycPage() {
         </Container>
       </section>
 
-      {/* Why Choose — editorial stripes + numbered pillars */}
+      {/* Why Choose - editorial stripes + numbered pillars */}
       <section className="section-py bg-background" aria-labelledby="why-heading">
         <Container size="lg">
           <Fade>
@@ -911,7 +911,7 @@ export function NeurologistNycPage() {
               Diagnostic testing that supports neurological care
             </h2>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-              Our neurologists order and read these tests in-house — results feed directly into your
+              Our neurologists order and read these tests in-house - results feed directly into your
               neurological workup without the usual referral chain.
             </p>
           </Fade>
