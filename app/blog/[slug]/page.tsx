@@ -14,7 +14,7 @@ interface PageProps {
 function blogPostSeo(post: BlogPost) {
   const path = `/blog/${post.slug}`;
   const seo = buildPageSeo({
-    title: post.seoTitle ?? `${post.title} — Umbrella Health Blog`,
+    title: post.seoTitle ?? `${post.title} - Umbrella Health Blog`,
     description: post.metaDescription ?? post.excerpt,
     path,
     type: "article",
