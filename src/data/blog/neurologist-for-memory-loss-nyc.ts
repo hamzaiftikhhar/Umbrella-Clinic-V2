@@ -134,7 +134,7 @@ export const neurologistForMemoryLossNycPost: BlogPost = {
     {
       type: "h2",
       heading: "When Memory Changes Are an Emergency",
-      subtitle: "Some symptoms can't wait for a booking — call 911.",
+      subtitle: "Some symptoms can't wait for a booking - call 911.",
     },
     { type: "p", text: "Call 911 right away for:" },
     {
@@ -232,7 +232,7 @@ export const neurologistForMemoryLossNycPost: BlogPost = {
     {
       type: "h2",
       heading: "Talking to a Loved One About Memory Changes",
-      subtitle: "Bringing it up can feel hard — a few tips help.",
+      subtitle: "Bringing it up can feel hard - a few tips help.",
     },
     {
       type: "p",
