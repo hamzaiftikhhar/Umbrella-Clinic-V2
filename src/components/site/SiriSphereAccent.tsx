@@ -14,7 +14,7 @@ type SiriSphereAccentProps = {
 };
 
 /**
- * Homepage visual accent — circular glass sphere with a muted looping video
+ * Homepage visual accent - circular glass sphere with a muted looping video
  * (Siri-style orb) framed on a soft glowing ring.
  */
 export function SiriSphereAccent({

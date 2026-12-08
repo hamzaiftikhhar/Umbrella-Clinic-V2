@@ -21,7 +21,7 @@ export function LocationBanner() {
           <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/30 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
 
-          {/* Asymmetric organic wave — high left, dips past center, rises right */}
+          {/* Asymmetric organic wave - high left, dips past center, rises right */}
           <svg
             className="pointer-events-none absolute inset-x-0 top-0 z-10 w-full fill-background"
             viewBox="0 0 1440 160"
@@ -46,13 +46,13 @@ export function LocationBanner() {
                   Modern Medicine In The Heart Of Lower Manhattan
                 </h2>
 
-                {/* Short version — mobile only */}
+                {/* Short version - mobile only */}
                 <p className="mt-4 max-w-xl text-sm leading-relaxed text-primary-foreground/90 sm:hidden">
                   Located in Lower Manhattan, Umbrella Health offers trusted primary care,
                   board-certified specialists, and comprehensive care for patients across New York
                   City.
                 </p>
-                {/* Full version — sm and above */}
+                {/* Full version - sm and above */}
                 <p className="mt-4 hidden max-w-xl text-sm leading-relaxed text-primary-foreground/90 sm:block sm:text-base">
                   Conveniently located in Lower Manhattan, near Union Square, Greenwich Village, and
                   the Flatiron District, Umbrella Health provides easy access to trusted primary

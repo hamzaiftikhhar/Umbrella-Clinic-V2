@@ -69,7 +69,7 @@ export function HomeHero() {
             </h1>
 
             <p className="mt-4 max-w-md text-pretty text-base font-normal leading-relaxed text-muted-foreground sm:text-[1.05rem]">
-              Expert primary care, board-certified specialists, and advanced diagnostics — all under
+              Expert primary care, board-certified specialists, and advanced diagnostics - all under
               one roof in Lower Manhattan.
             </p>
 

@@ -29,7 +29,7 @@ const points: {
     healthIcon: "scanner",
     title: "Advanced Diagnostics",
     description:
-      "In-house testing and imaging so you get answers faster — without leaving the clinic.",
+      "In-house testing and imaging so you get answers faster - without leaving the clinic.",
   },
   {
     healthIcon: "hospital",
@@ -121,7 +121,7 @@ export function UmbrellaDifference() {
           </div>
         </div>
 
-        {/* Five feature cards — larger duotone icons + supporting text + hover */}
+        {/* Five feature cards - larger duotone icons + supporting text + hover */}
         <div className="mt-12 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-5 lg:gap-5">
           {points.map((p, index) => (
             <div
