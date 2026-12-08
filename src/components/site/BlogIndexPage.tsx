@@ -8,7 +8,7 @@ import { BLOG_POSTS, type BlogPost } from "@/data/blog-posts";
 import { CTABanner } from "./primitives/CTABanner";
 import { cn } from "@/lib/utils";
 
-/** Specialty-first order — mirrors site architecture, then supporting topics. */
+/** Specialty-first order - mirrors site architecture, then supporting topics. */
 const CATEGORY_ORDER = [
   "Primary Care",
   "Cardiology",
@@ -130,7 +130,7 @@ export function BlogIndexPage() {
             Clear answers for NYC patients.
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            Practical guides from Umbrella Health physicians — pick a topic below to find what you
+            Practical guides from Umbrella Health physicians - pick a topic below to find what you
             need.
           </p>
 
