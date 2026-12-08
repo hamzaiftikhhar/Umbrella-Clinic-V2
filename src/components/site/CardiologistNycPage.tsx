@@ -707,7 +707,7 @@ export function CardiologistNycPage() {
         </Container>
       </section>
 
-      {/* 7. Related services — Sword Health–inspired pastels (this section only) */}
+      {/* 7. Related services - Sword Health–inspired pastels (this section only) */}
       <section
         className="section-py relative overflow-hidden"
         aria-labelledby="related-heading"
