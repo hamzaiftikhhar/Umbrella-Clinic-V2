@@ -7,7 +7,7 @@ export const SYNAPSE_REQUIRED_EMBED_ORIGINS = [
   SITE_URL,
 ].filter((origin, index, list) => origin && list.indexOf(origin) === index);
 
-/** Public iframe embed — Synapse handles chat API calls inside the iframe. */
+/** Public iframe embed - Synapse handles chat API calls inside the iframe. */
 export function getSynapseEmbedSrc(
   appUrl: string = SYNAPSE_APP_URL,
   clinicSlug: string = SYNAPSE_CLINIC_SLUG,

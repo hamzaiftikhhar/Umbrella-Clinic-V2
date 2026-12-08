@@ -61,7 +61,7 @@ export function writeCachedWidgetAppearance(appearance: WidgetAppearance) {
         greeting: appearance.greeting,
         primaryColor: appearance.primaryColor,
         textColor: appearance.textColor,
-        // Avatars are large data URLs — cache colors/name only.
+        // Avatars are large data URLs - cache colors/name only.
         avatarUrl: appearance.avatarUrl.startsWith("data:") ? "" : appearance.avatarUrl,
         cornerRadius: appearance.cornerRadius,
       }),
