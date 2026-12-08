@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/cardiologist-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/cardiologist-nyc - do not edit without client approval. */
 
 export const CARDIOLOGY_CLINIC_PHONE = "(347) 667-8272";
 
