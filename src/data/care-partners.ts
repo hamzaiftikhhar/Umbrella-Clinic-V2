@@ -1,6 +1,6 @@
 /**
  * Trusted care partners Umbrella Health works with for coordinated patient care.
- * Keep claims conservative — partners are independent practices unless stated otherwise.
+ * Keep claims conservative - partners are independent practices unless stated otherwise.
  */
 
 export interface CarePartner {
@@ -25,7 +25,7 @@ export const SIDELINE_PHYSICAL_THERAPY: CarePartner = {
   tagline: "Move better. Live higher.",
   role: "Physical therapy partner",
   summary:
-    "When rehabilitation and movement care are part of your plan, Umbrella Health coordinates with Sideline Physical Therapy — an independent PT practice focused on helping patients move with less pain and more confidence.",
+    "When rehabilitation and movement care are part of your plan, Umbrella Health coordinates with Sideline Physical Therapy - an independent PT practice focused on helping patients move with less pain and more confidence.",
   phone: "(718) 773-4190",
   email: "info@sidelinept.com",
   website: "https://www.sidelinept.com",
@@ -33,7 +33,7 @@ export const SIDELINE_PHYSICAL_THERAPY: CarePartner = {
   instagram: "@Sidelineptny",
   instagramUrl: "https://www.instagram.com/sidelineptny/",
   logo: "/images/partners/sideline-physical-therapy-alt.webp",
-  logoAlt: "Sideline Physical Therapy — Move better. Live higher.",
+  logoAlt: "Sideline Physical Therapy - Move better. Live higher.",
 };
 
 /** Ordered list for partner sections / future partners. */
