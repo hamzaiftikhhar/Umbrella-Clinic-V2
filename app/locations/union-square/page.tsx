@@ -6,9 +6,9 @@ import { NEIGHBORHOOD_AREAS } from "@/data/seo-faqs";
 import { localClinicSchema } from "@/lib/schema";
 
 const seo = buildPageSeo({
-  title: "Primary & Specialty Care near Union Square — Umbrella Health",
+  title: "Primary & Specialty Care near Union Square - Umbrella Health",
   description:
-    "Board-certified primary care and specialists a short walk from Union Square, NYC. In-house diagnostics, insurance accepted — book online.",
+    "Board-certified primary care and specialists a short walk from Union Square, NYC. In-house diagnostics, insurance accepted - book online.",
   path: "/locations/union-square",
   geo: true,
   crumbs: [

@@ -28,7 +28,7 @@ const places = [
 ];
 
 const seo = buildPageSeo({
-  title: "Neighborhoods We Serve — Umbrella Health NYC",
+  title: "Neighborhoods We Serve - Umbrella Health NYC",
   description:
     "Multispecialty care from one NoHo clinic serving Union Square, Tribeca/FiDi, SoHo, Greenwich Village, and commutable Brooklyn neighborhoods.",
   path: "/locations",
@@ -47,7 +47,7 @@ function Page() {
         title="serving downtown."
         description="Our NoHo flagship serves patients across Union Square, Tribeca/FiDi, SoHo, and commutable Brooklyn neighborhoods."
         image={IMG.nyc}
-        imageAlt="Umbrella Health clinic neighborhood — Lower Manhattan, NYC"
+        imageAlt="Umbrella Health clinic neighborhood - Lower Manhattan, NYC"
         crumbs={[{ label: "Home", to: "/" }, { label: "Locations" }]}
       />
       <section className="py-20 sm:py-28">

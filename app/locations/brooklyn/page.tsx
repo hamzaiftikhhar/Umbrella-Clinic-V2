@@ -6,7 +6,7 @@ import { NEIGHBORHOOD_AREAS } from "@/data/seo-faqs";
 import { localClinicSchema } from "@/lib/schema";
 
 const seo = buildPageSeo({
-  title: "Care for Brooklyn Professionals — Umbrella Health NYC",
+  title: "Care for Brooklyn Professionals - Umbrella Health NYC",
   description:
     "Board-certified primary care and specialists commutable from Williamsburg, DUMBO, and Brooklyn Heights. One NoHo clinic, insurance accepted.",
   path: "/locations/brooklyn",

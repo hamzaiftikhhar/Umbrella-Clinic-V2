@@ -6,9 +6,9 @@ import { NEIGHBORHOOD_AREAS } from "@/data/seo-faqs";
 import { localClinicSchema } from "@/lib/schema";
 
 const seo = buildPageSeo({
-  title: "Primary & Specialty Care near SoHo — Umbrella Health",
+  title: "Primary & Specialty Care near SoHo - Umbrella Health",
   description:
-    "Multispecialty primary care and specialists for SoHo and Nolita patients. Two blocks from Spring Street — insurance accepted, book online.",
+    "Multispecialty primary care and specialists for SoHo and Nolita patients. Two blocks from Spring Street - insurance accepted, book online.",
   path: "/locations/soho",
   geo: true,
   crumbs: [{ label: "Home", to: "/" }, { label: "Locations", to: "/locations" }, { label: "SoHo" }],

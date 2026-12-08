@@ -6,9 +6,9 @@ import { NEIGHBORHOOD_AREAS } from "@/data/seo-faqs";
 import { localClinicSchema } from "@/lib/schema";
 
 const seo = buildPageSeo({
-  title: "Primary & Specialty Care near Tribeca / FiDi — Umbrella Health",
+  title: "Primary & Specialty Care near Tribeca / FiDi - Umbrella Health",
   description:
-    "Board-certified primary care and specialists for Tribeca and Financial District professionals. In-house diagnostics at our NoHo clinic — insurance accepted.",
+    "Board-certified primary care and specialists for Tribeca and Financial District professionals. In-house diagnostics at our NoHo clinic - insurance accepted.",
   path: "/locations/tribeca-fidi",
   geo: true,
   crumbs: [
