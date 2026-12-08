@@ -8,7 +8,7 @@ const article = articles.find((a) => a.slug === "cholesterol-panel-explained")!;
 const articlePath = `/resources/decoding-your-diagnostics/${article.slug}`;
 
 const seo = buildPageSeo({
-  title: `${article.title} — Umbrella Health`,
+  title: `${article.title} - Umbrella Health`,
   description: article.excerpt,
   path: articlePath,
   type: "article",

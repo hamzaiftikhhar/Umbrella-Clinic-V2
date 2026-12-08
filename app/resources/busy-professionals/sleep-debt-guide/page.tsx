@@ -8,7 +8,7 @@ const article = articles.find((a) => a.slug === "sleep-debt-guide")!;
 const articlePath = `/resources/busy-professionals/${article.slug}`;
 
 const seo = buildPageSeo({
-  title: `${article.title} — Umbrella Health`,
+  title: `${article.title} - Umbrella Health`,
   description: article.excerpt,
   path: articlePath,
   type: "article",
