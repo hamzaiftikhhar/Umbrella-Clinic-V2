@@ -11,7 +11,7 @@ export const primaryCareVsInternalMedicinePost: BlogPost = {
   slug: BLOG_SLUGS.primaryCareVsInternalMedicine,
   title: "Primary Care vs. Internal Medicine: What's the Difference?",
   subtitle:
-    "How internists, family doctors and PCPs overlap — and how to choose the right adult primary care fit in NYC.",
+    "How internists, family doctors and PCPs overlap - and how to choose the right adult primary care fit in NYC.",
   excerpt:
     "Primary care vs internal medicine: learn how internists, family doctors and PCPs differ and which fits your needs. Book adult primary care in NYC today.",
   seoTitle: "Primary Care vs Internal Medicine: What's the Difference?",
