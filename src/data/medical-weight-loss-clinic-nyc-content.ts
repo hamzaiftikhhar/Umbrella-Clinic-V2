@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/medical-weight-loss-clinic-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/medical-weight-loss-clinic-nyc - do not edit without client approval. */
 
 export const WEIGHT_LOSS_CLINIC_PHONE = "(347) 667-8272";
 export const WEIGHT_LOSS_CLINIC_ADDRESS = "32 W 14th Street, New York, NY 10011";
