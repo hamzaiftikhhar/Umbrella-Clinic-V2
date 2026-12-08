@@ -1,6 +1,6 @@
 /**
  * Verified clinic hours (America/New_York).
- * Source: Clinic ops — Umbrella Health, 32 West 14th Street, NYC.
+ * Source: Clinic ops - Umbrella Health, 32 West 14th Street, NYC.
  *
  * Mon, Tue, Fri: 9am–7pm
  * Wed, Thu: 9am–5pm

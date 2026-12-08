@@ -152,7 +152,7 @@ export const PHYSICIANS: Physician[] = [
       "https://www.zocdoc.com/doctor/cale-li-md-604186?reason_visit=-1&insuranceCarrier=-1&insurancePlan=-1&dr_specialty=-1&isNewPatient=false&referrerType=widget",
     npi: "1134784762",
     rating: { value: 4.65, reviewCount: 609, waitTime: 4.76, bedsideManner: 4.81 },
-    bio: "Dr. Cale Li provides comprehensive primary care for adults with a focus on preventive care, same-day visits, and efficient, high-quality treatment. He earned his medical degree at Columbia University College of Physicians and Surgeons and trained in Internal Medicine at NYU Langone. Patients choose Dr. Li for his calm, thorough approach — especially busy Manhattan professionals who want a responsive physician for both acute concerns and long-term health management.",
+    bio: "Dr. Cale Li provides comprehensive primary care for adults with a focus on preventive care, same-day visits, and efficient, high-quality treatment. He earned his medical degree at Columbia University College of Physicians and Surgeons and trained in Internal Medicine at NYU Langone. Patients choose Dr. Li for his calm, thorough approach - especially busy Manhattan professionals who want a responsive physician for both acute concerns and long-term health management.",
     education: [
       { institution: "Columbia University", credential: "Doctor of Medicine" },
       {
@@ -189,7 +189,7 @@ export const PHYSICIANS: Physician[] = [
     ],
     reviewHighlight: {
       quote:
-        "My first experience exceeded my expectations. Clean, organized, welcoming — and they're open on weekends, which is convenient for busy schedules.",
+        "My first experience exceeded my expectations. Clean, organized, welcoming - and they're open on weekends, which is convenient for busy schedules.",
       author: "Jhosie Trisha O.",
       date: "June 2026",
     },
@@ -341,7 +341,7 @@ export const PHYSICIANS: Physician[] = [
       },
       {
         q: "Does Umbrella Health offer cardiac diagnostics on site?",
-        a: "Yes. Patients have access to on-site EKG, echocardiography, Holter monitoring, and coordinated imaging — often same visit as your cardiology appointment.",
+        a: "Yes. Patients have access to on-site EKG, echocardiography, Holter monitoring, and coordinated imaging - often same visit as your cardiology appointment.",
       },
     ],
     accent: "navy",
@@ -357,7 +357,7 @@ export const PHYSICIANS: Physician[] = [
     zocdocUrl:
       "https://www.zocdoc.com/practice/umbrella-health-109109?lock=true&isNewPatient=false&referrerType=widget",
     rating: { value: 4.8, reviewCount: 12, waitTime: 4.6, bedsideManner: 4.9 },
-    bio: "Dr. Bhavana Sunkara is a full-time primary care physician at Umbrella Health in Lower Manhattan. She is known for a friendly, approachable bedside manner and for combining clear communication with thoughtful treatment plans. Patients appreciate her attentiveness for both urgent concerns and long-term health management — including annual physicals, same-day sick visits, chronic disease care, and preventive health.",
+    bio: "Dr. Bhavana Sunkara is a full-time primary care physician at Umbrella Health in Lower Manhattan. She is known for a friendly, approachable bedside manner and for combining clear communication with thoughtful treatment plans. Patients appreciate her attentiveness for both urgent concerns and long-term health management - including annual physicals, same-day sick visits, chronic disease care, and preventive health.",
     education: [
       { institution: "U.S. Medical School", credential: "Doctor of Medicine" },
       {
@@ -395,7 +395,7 @@ export const PHYSICIANS: Physician[] = [
     ],
     reviewHighlight: {
       quote:
-        "Dr. Sunkara was very personable and took time with my concerns. Clear explanations and a thoughtful plan — I would highly recommend her.",
+        "Dr. Sunkara was very personable and took time with my concerns. Clear explanations and a thoughtful plan - I would highly recommend her.",
       author: "Verified patient",
     },
     faqs: [

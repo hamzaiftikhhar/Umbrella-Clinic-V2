@@ -14,7 +14,7 @@ export type ClinicalService = {
   healthIcon: HealthIconName;
 };
 
-/** Homepage grid + Our Specialties nav — keep in sync */
+/** Homepage grid + Our Specialties nav - keep in sync */
 export const CLINICAL_SERVICES: ClinicalService[] = [
   {
     label: "Primary Care NYC",

@@ -2,7 +2,7 @@ import { HEADER_NAV_ITEMS, ROUTES, SPECIALTY_NAV_ITEMS } from "./site-architectu
 
 export type NavItem = { label: string; to: string };
 
-/** Our Specialties dropdown — hub children only */
+/** Our Specialties dropdown - hub children only */
 export const SPECIALTIES_NAV: NavItem[] = SPECIALTY_NAV_ITEMS.map(({ label, to }) => ({
   label,
   to,
@@ -14,7 +14,7 @@ export const PRIMARY_NAV: NavItem[] = HEADER_NAV_ITEMS.map(({ label, to }) => ({
   to,
 }));
 
-/** Architecture-only links — no soft/legacy URLs that leak crawl equity. */
+/** Architecture-only links - no soft/legacy URLs that leak crawl equity. */
 export const MORE_NAV: NavItem[] = [
   { label: "Insurance", to: ROUTES.insurance },
   { label: "Patient Reviews", to: ROUTES.patientReviews },

@@ -1,5 +1,5 @@
 /**
- * Clinic-confirmed stats — verified by the clinic and safe to use in schema,
+ * Clinic-confirmed stats - verified by the clinic and safe to use in schema,
  * meta descriptions, H1s, FAQs, and content.
  *
  * Set CLINIC_RATING_PENDING_VERIFICATION = true again only if the rating
