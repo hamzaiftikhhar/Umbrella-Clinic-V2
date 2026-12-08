@@ -9,11 +9,11 @@ import { SITE_URL } from "@/lib/site";
  */
 export default function robots(): MetadataRoute.Robots {
   const disallowJunk = [
-    // Private / debug / thin lead-gen — should never appear in search
+    // Private / debug / thin lead-gen - should never appear in search
     "/portal",
     "/schema",
     "/longevity/waitlist",
-    // Redirect aliases (canonicals live elsewhere — avoid duplicate crawl)
+    // Redirect aliases (canonicals live elsewhere - avoid duplicate crawl)
     "/visit-us",
     "/reviews",
     "/medical-spa",

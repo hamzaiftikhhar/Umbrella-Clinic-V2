@@ -61,14 +61,14 @@ export async function POST(request: Request) {
 
   const { name, email, message, website, startedAt } = parsed.data;
 
-  // Honeypot filled — pretend success so bots do not retry.
+  // Honeypot filled - pretend success so bots do not retry.
   if (website && website.length > 0) {
     return NextResponse.json({ ok: true });
   }
 
   const elapsed = typeof startedAt === "number" ? Date.now() - startedAt : 0;
   if (!startedAt || elapsed < MIN_SUBMIT_MS || elapsed > 1000 * 60 * 60 * 24) {
-    // Timing / missing token — pretend success to avoid tipping off bots.
+    // Timing / missing token - pretend success to avoid tipping off bots.
     return NextResponse.json({ ok: true });
   }
 
@@ -102,7 +102,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json({
       ok: true,
-      message: `Thanks — your message was sent to ${SITE_NAME}. We will reply by email.`,
+      message: `Thanks - your message was sent to ${SITE_NAME}. We will reply by email.`,
     });
   } catch (err) {
     console.error("[contact] Unexpected send failure:", err);

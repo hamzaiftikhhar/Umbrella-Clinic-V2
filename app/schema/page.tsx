@@ -24,7 +24,7 @@ export default function SchemaDebugPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
             Google reads <code className="text-sm">application/ld+json</code> embedded in each
-            page&apos;s HTML — not this URL. Use this page to inspect the entity graph for
+            page&apos;s HTML - not this URL. Use this page to inspect the entity graph for
             Organization, MedicalClinic, Physician, and FAQ schemas.
           </p>
 
