@@ -42,7 +42,7 @@ function SectionCta({ label }: { label: string }) {
 export function MedicalSpaNycPage() {
   return (
     <main className="overflow-x-clip">
-      {/* Hero — full-bleed premium */}
+      {/* Hero - full-bleed premium */}
       <section className="relative min-h-[min(92vh,920px)] overflow-hidden bg-background pt-24 sm:pt-28">
         <GeoImage
           src={IMG.medicalSpaNycHero}
@@ -110,7 +110,7 @@ export function MedicalSpaNycPage() {
         </Container>
       </section>
 
-      {/* Treatments overview — asymmetric + clipped image */}
+      {/* Treatments overview - asymmetric + clipped image */}
       <section className="section-py bg-background" aria-labelledby="treatments-heading">
         <Container size="lg">
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
@@ -170,7 +170,7 @@ export function MedicalSpaNycPage() {
         </Container>
       </section>
 
-      {/* Botox + Fillers — dual editorial cards */}
+      {/* Botox + Fillers - dual editorial cards */}
       <section
         className="section-py bg-[color:var(--cream)]/45"
         aria-labelledby="injectables-heading"
@@ -210,7 +210,7 @@ export function MedicalSpaNycPage() {
         </Container>
       </section>
 
-      {/* Facials — landscape band + floating copy */}
+      {/* Facials - landscape band + floating copy */}
       <section className="relative overflow-hidden" aria-labelledby="facials-heading">
         <div className="relative min-h-[420px] lg:min-h-[520px]">
           <GeoImage
@@ -238,7 +238,7 @@ export function MedicalSpaNycPage() {
         </Container>
       </section>
 
-      {/* Microneedling — circular premium cutout */}
+      {/* Microneedling - circular premium cutout */}
       <section className="section-py bg-background" aria-labelledby="micro-heading">
         <Container size="lg">
           <div className="grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
@@ -267,7 +267,7 @@ export function MedicalSpaNycPage() {
         </Container>
       </section>
 
-      {/* Peels + PRP — stacked rails */}
+      {/* Peels + PRP - stacked rails */}
       <section className="section-py bg-[color:var(--cream)]/40" aria-labelledby="renewal-heading">
         <Container size="lg">
           <h2 id="renewal-heading" className="sr-only">
