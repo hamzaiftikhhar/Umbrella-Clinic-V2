@@ -23,8 +23,9 @@ function PartnerCard({ partner }: { partner: CarePartner }) {
             <GeoImage
               src={partner.logo}
               alt={partner.logoAlt}
-              width={880}
-              height={480}
+              width={1024}
+              height={292}
+              unoptimized
               className="h-auto w-full object-contain"
             />
           </div>
