@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/primary-care-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/primary-care-nyc - do not edit without client approval. */
 
 export const PRIMARY_CARE_CLINIC_ADDRESS =
   "32 West 14th Street, New York, New York 10011, United States";
