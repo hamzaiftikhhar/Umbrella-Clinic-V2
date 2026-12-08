@@ -1,5 +1,5 @@
 export interface BlogLink {
-  /** Visible anchor text — keep authentic; do not rewrite. */
+  /** Visible anchor text - keep authentic; do not rewrite. */
   label: string;
   href: string;
 }
