@@ -104,7 +104,7 @@ export function ContactForm() {
       }
 
       setStatus("success");
-      setServerMessage(data.message || "Thanks — your message was sent. We will reply by email.");
+      setServerMessage(data.message || "Thanks - your message was sent. We will reply by email.");
       reset({ name: "", email: "", message: "", website: "" });
     } catch {
       setStatus("error");
@@ -116,7 +116,7 @@ export function ContactForm() {
     <div className="border border-border/60 bg-card p-5 shadow-[var(--shadow-card)] sm:p-7 md:p-8">
       <FormNotice tone="neutral" title="Please note">
         Do not include medical information or sensitive patient details. This form is for general
-        enquiries only — not clinical messages or medical records.
+        enquiries only - not clinical messages or medical records.
       </FormNotice>
 
       <form
@@ -206,7 +206,7 @@ export function ContactForm() {
             disabled={isSubmitting}
             aria-invalid={Boolean(errors.message)}
             aria-describedby={errors.message ? "contact-message-error" : "contact-message-hint"}
-            placeholder="Hours, insurance, or how to get started — keep it general."
+            placeholder="Hours, insurance, or how to get started - keep it general."
             className={cn(
               fieldClass,
               "min-h-[8.5rem] resize-y",
@@ -252,7 +252,7 @@ export function ContactForm() {
 
         <div className="flex flex-col gap-3 border-t border-border/50 pt-5 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
           <p id="contact-form-privacy" className="text-xs leading-relaxed text-muted-foreground">
-            We may reply by email about your enquiry. Do not use this form for emergencies — call
+            We may reply by email about your enquiry. Do not use this form for emergencies - call
             911.
           </p>
           <PremiumButton

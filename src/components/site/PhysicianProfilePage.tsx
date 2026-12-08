@@ -75,7 +75,7 @@ export function PhysicianProfilePage({ physician }: PhysicianProfilePageProps) {
                 <blockquote className="mt-6 border-l-2 border-primary/30 pl-4 text-base italic leading-relaxed text-muted-foreground">
                   &ldquo;{physician.reviewHighlight.quote}&rdquo;
                   <footer className="mt-2 text-sm not-italic text-foreground/70">
-                    — {physician.reviewHighlight.author}
+ - {physician.reviewHighlight.author}
                   </footer>
                 </blockquote>
               )}

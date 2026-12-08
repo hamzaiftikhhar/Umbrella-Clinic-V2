@@ -76,7 +76,7 @@ export function InsuranceFinderPanel({ variant = "inline", className }: Insuranc
               onKeyDown={(e) => {
                 if (e.key === "Enter") handleSearch();
               }}
-              placeholder="Search by carrier or plan — e.g. Aetna, Empire, Medicare"
+              placeholder="Search by carrier or plan - e.g. Aetna, Empire, Medicare"
               className={
                 isInline
                   ? "h-12 w-full rounded-xl bg-transparent pl-11 pr-4 text-sm text-foreground outline-none placeholder:text-muted-foreground sm:h-11 sm:rounded-full"
@@ -174,7 +174,7 @@ export function InsuranceFinderPanel({ variant = "inline", className }: Insuranc
             </ul>
             {results.length === MAX_INSURANCE_RESULTS && (
               <p className="mt-3 text-xs text-muted-foreground">
-                Showing first {MAX_INSURANCE_RESULTS} matches — try a more specific plan name.
+                Showing first {MAX_INSURANCE_RESULTS} matches - try a more specific plan name.
               </p>
             )}
           </div>

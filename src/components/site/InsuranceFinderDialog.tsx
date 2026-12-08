@@ -99,7 +99,7 @@ export function InsuranceFinderDialog() {
               {exactMatch && (
                 <li className="mb-3 flex items-start gap-2 rounded-xl bg-accent-emerald-surface px-3 py-2.5 text-sm text-accent-emerald">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-                  <span>Likely in-network — our team will confirm at booking.</span>
+                  <span>Likely in-network - our team will confirm at booking.</span>
                 </li>
               )}
               {results.map((result) => (
@@ -124,7 +124,7 @@ export function InsuranceFinderDialog() {
               ))}
               {results.length === MAX_INSURANCE_RESULTS && (
                 <p className="pt-2 text-xs text-muted-foreground">
-                  Showing first {MAX_INSURANCE_RESULTS} matches — refine your search for more
+                  Showing first {MAX_INSURANCE_RESULTS} matches - refine your search for more
                   specific results.
                 </p>
               )}
