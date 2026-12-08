@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ArrowUpRight, Check, MapPin, Phone } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Calendar, Check, MapPin, Phone } from "lucide-react";
 import { Link } from "@/components/AppLink";
 import { Container } from "./primitives/Container";
 import { BookButton } from "./primitives/BookButton";
@@ -20,7 +20,7 @@ import {
   PT_NYC_SEO,
   PT_WHY,
 } from "@/data/physical-therapy-nyc-content";
-import { CLINIC_GOOGLE_MAPS_URL } from "@/lib/site";
+import { CLINIC_GOOGLE_MAPS_URL, SITE_PHONE } from "@/lib/site";
 import {
   Accordion,
   AccordionContent,
@@ -29,7 +29,7 @@ import {
 } from "@/components/ui/accordion";
 
 const PARTNER = SIDELINE_PHYSICAL_THERAPY;
-const PARTNER_TEL = PARTNER.phone.replace(/\D/g, "");
+const PHONE_TEL = SITE_PHONE.replace(/\D/g, "");
 
 export function PhysicalTherapyNycPage() {
   return (
@@ -105,30 +105,47 @@ export function PhysicalTherapyNycPage() {
 
       <section className="section-py bg-background" aria-labelledby="pt-why-heading">
         <Container size="lg">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
-              Why it matters
-            </p>
-            <h2
-              id="pt-why-heading"
-              className="font-display mt-3 text-balance text-3xl font-semibold tracking-[-0.03em] text-foreground sm:text-4xl"
-            >
-              {PT_WHY.heading}
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground">{PT_WHY.intro}</p>
-          </div>
-          <div className="mt-10 grid gap-5 sm:grid-cols-2">
-            {PT_WHY.points.map((point) => (
-              <div
-                key={point.title}
-                className="rounded-2xl border border-border/60 bg-card p-6 shadow-[var(--shadow-soft)]"
-              >
-                <h3 className="font-display text-xl font-semibold tracking-[-0.02em] text-foreground">
-                  {point.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{point.body}</p>
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-5">
+              <div className="relative overflow-hidden rounded-[1.75rem] border border-border/50 shadow-[var(--shadow-elegant)]">
+                <div className="relative aspect-[4/5] sm:aspect-[5/6]">
+                  <GeoImage
+                    src={IMG.physicalTherapyNeck}
+                    alt={PT_NYC_SEO.neckImageAlt}
+                    fill
+                    className="object-cover object-center"
+                    sizes="(max-width: 1024px) 100vw, 36vw"
+                  />
+                </div>
               </div>
-            ))}
+            </div>
+            <div className="lg:col-span-7">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+                Why it matters
+              </p>
+              <h2
+                id="pt-why-heading"
+                className="font-display mt-3 text-balance text-3xl font-semibold tracking-[-0.03em] text-foreground sm:text-4xl"
+              >
+                {PT_WHY.heading}
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-muted-foreground">{PT_WHY.intro}</p>
+              <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                {PT_WHY.points.map((point) => (
+                  <div
+                    key={point.title}
+                    className="rounded-2xl border border-border/60 bg-card p-5 shadow-[var(--shadow-soft)]"
+                  >
+                    <h3 className="font-display text-lg font-semibold tracking-[-0.02em] text-foreground">
+                      {point.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                      {point.body}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </Container>
       </section>
@@ -138,7 +155,7 @@ export function PhysicalTherapyNycPage() {
         aria-labelledby="pt-conditions-heading"
       >
         <Container size="lg">
-          <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:gap-16">
+          <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start lg:gap-16">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
                 Who it helps
@@ -152,6 +169,17 @@ export function PhysicalTherapyNycPage() {
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
                 {PT_CONDITIONS.intro}
               </p>
+              <div className="relative mt-8 overflow-hidden rounded-[1.75rem] border border-border/50 shadow-[var(--shadow-elegant)]">
+                <div className="relative aspect-[16/11]">
+                  <GeoImage
+                    src={IMG.physicalTherapyManual}
+                    alt={PT_NYC_SEO.manualImageAlt}
+                    fill
+                    className="object-cover object-center"
+                    sizes="(max-width: 1024px) 100vw, 42vw"
+                  />
+                </div>
+              </div>
               <Link
                 href={ROUTES.painManagement}
                 className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
@@ -177,33 +205,50 @@ export function PhysicalTherapyNycPage() {
 
       <section className="section-py bg-background" aria-labelledby="pt-process-heading">
         <Container size="lg">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
-              Care path
-            </p>
-            <h2
-              id="pt-process-heading"
-              className="font-display mt-3 text-balance text-3xl font-semibold tracking-[-0.03em] text-foreground sm:text-4xl"
-            >
-              {PT_HOWITWORKS.heading}
-            </h2>
-          </div>
-          <ol className="mt-10 grid gap-5 md:grid-cols-3">
-            {PT_HOWITWORKS.steps.map((step, index) => (
-              <li
-                key={step.title}
-                className="rounded-2xl border border-border/60 bg-card p-6 shadow-[var(--shadow-card)]"
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-7">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+                Care path
+              </p>
+              <h2
+                id="pt-process-heading"
+                className="font-display mt-3 text-balance text-3xl font-semibold tracking-[-0.03em] text-foreground sm:text-4xl"
               >
-                <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
-                  Step {index + 1}
-                </p>
-                <h3 className="font-display mt-3 text-xl font-semibold tracking-[-0.02em] text-foreground">
-                  {step.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
-              </li>
-            ))}
-          </ol>
+                {PT_HOWITWORKS.heading}
+              </h2>
+              <ol className="mt-8 grid gap-4 sm:grid-cols-3">
+                {PT_HOWITWORKS.steps.map((step, index) => (
+                  <li
+                    key={step.title}
+                    className="rounded-2xl border border-border/60 bg-card p-5 shadow-[var(--shadow-card)]"
+                  >
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
+                      Step {index + 1}
+                    </p>
+                    <h3 className="font-display mt-3 text-lg font-semibold tracking-[-0.02em] text-foreground">
+                      {step.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                      {step.body}
+                    </p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div className="lg:col-span-5">
+              <div className="relative overflow-hidden rounded-[1.75rem] border border-border/50 shadow-[var(--shadow-elegant)]">
+                <div className="relative aspect-[4/3]">
+                  <GeoImage
+                    src={IMG.physicalTherapyGuided}
+                    alt={PT_NYC_SEO.guidedImageAlt}
+                    fill
+                    className="object-cover object-center"
+                    sizes="(max-width: 1024px) 100vw, 36vw"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
         </Container>
       </section>
 
@@ -273,20 +318,32 @@ export function PhysicalTherapyNycPage() {
       <section className="section-py border-t border-border/50 bg-[color:var(--cream)]">
         <Container size="lg">
           <div className="relative overflow-hidden rounded-[2rem] border border-border/50 bg-gradient-to-br from-background via-[color:var(--secondary)]/40 to-[color:var(--accent)]/30 px-8 py-14 text-center shadow-[var(--shadow-elegant)] sm:px-14 sm:py-16">
-            <h2 className="font-display mx-auto max-w-2xl text-balance text-3xl font-semibold leading-[1.06] text-foreground sm:text-4xl">
+            <div
+              className="pointer-events-none absolute -bottom-16 -left-16 h-48 w-48 rounded-full bg-[color:var(--navy-700)]/12 blur-2xl"
+              aria-hidden
+            />
+            <div
+              className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[color:var(--navy-800)]/8 blur-2xl"
+              aria-hidden
+            />
+            <Calendar className="mx-auto h-10 w-10 text-primary" aria-hidden />
+            <h2 className="font-display mx-auto mt-5 max-w-2xl text-balance text-3xl font-semibold leading-[1.06] text-foreground sm:text-4xl">
               {PT_FINAL_CTA.heading}
             </h2>
             <p className="mx-auto mt-5 max-w-xl leading-relaxed text-muted-foreground">
-              {PT_FINAL_CTA.paragraph}
+              {PT_FINAL_CTA.paragraph1}
+            </p>
+            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted-foreground">
+              {PT_FINAL_CTA.paragraph2}
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
               <BookButton>{PT_FINAL_CTA.bookCta}</BookButton>
               <a
-                href={`tel:${PARTNER_TEL}`}
+                href={`tel:${PHONE_TEL}`}
                 className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background px-6 py-3 text-sm font-medium text-foreground shadow-[var(--shadow-soft)] hover:border-primary/25"
               >
                 <Phone className="h-5 w-5 text-primary" aria-hidden />
-                {PT_FINAL_CTA.partnerCta}
+                {PT_FINAL_CTA.callCta}
               </a>
             </div>
           </div>
