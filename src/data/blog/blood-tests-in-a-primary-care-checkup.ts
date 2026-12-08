@@ -17,7 +17,7 @@ export const bloodTestsCheckupPost: BlogPost = {
   slug: BLOG_SLUGS.bloodTestsCheckup,
   title: "What Blood Tests Are Included in a Primary Care Checkup?",
   subtitle:
-    "Common labs like CBC, CMP, lipid panel and A1C — why they are ordered, how to prepare, and how results are used in context.",
+    "Common labs like CBC, CMP, lipid panel and A1C - why they are ordered, how to prepare, and how results are used in context.",
   excerpt:
     "Learn which blood tests in a primary care checkup are common, like CBC, CMP, lipid panel and A1C, plus fasting tips. Book blood work at Umbrella Health NYC.",
   seoTitle: "Blood Tests in a Primary Care Checkup: What's Included",
