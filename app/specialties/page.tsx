@@ -15,9 +15,9 @@ const specialties = CLINICAL_SERVICES.map((service) => ({
 }));
 
 const seo = buildPageSeo({
-  title: "Specialties — Umbrella Health NYC",
+  title: "Specialties - Umbrella Health NYC",
   description:
-    "Primary care, cardiology, neurology, sleep, pain management, physical therapy, and more — one multispecialty NYC clinic, one record, one team.",
+    "Primary care, cardiology, neurology, sleep, pain management, physical therapy, and more - one multispecialty NYC clinic, one record, one team.",
   path: "/specialties",
   crumbs: [{ label: "Home", to: "/" }, { label: "Specialties" }],
 });
@@ -30,7 +30,7 @@ function Page() {
         eyebrow="Departments"
         title="under one roof."
         italic="Multispecialty care,"
-        description="From annual physicals to interventional cardiology and pain procedures — our specialists share a record, a hallway, and a plan for you."
+        description="From annual physicals to interventional cardiology and pain procedures - our specialists share a record, a hallway, and a plan for you."
         image={IMG.clinicInterior}
         imageAlt="Umbrella Health multispecialty clinic interior"
       />
