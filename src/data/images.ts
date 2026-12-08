@@ -116,6 +116,10 @@ export const IMG = {
   medicalWeightLossBeforeAfter: "/images/medical-weight-loss-before-after-results.webp",
   /** Doctor–patient consultation (versatile across specialties) */
   doctorConsultationPhysio: "/images/doctor-consultation-physio.webp",
+  /** Physical Therapy NYC — specialty hero / card */
+  physicalTherapyHero: "/images/pain-management/physio.webp",
+  /** Physical Therapy NYC — consultation alternate */
+  physicalTherapyConsult: "/images/doctor-consultation-physio.webp",
   /** Diagnostic Testing NYC — premium hero */
   diagnosticTestingHero: "/images/diagnostic-testing-nyc-hero.webp",
   /** Diagnostic Testing — laboratory & blood work */
