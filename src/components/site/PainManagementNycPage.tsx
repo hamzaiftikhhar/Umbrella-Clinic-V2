@@ -303,7 +303,7 @@ export function PainManagementNycPage() {
             </div>
           </Block>
 
-          {/* Treatment pathways — sticky image with scroll reveal */}
+          {/* Treatment pathways - sticky image with scroll reveal */}
           <Block className="mt-16">
             <div className="rounded-[2.25rem] border border-border/50 bg-[color:var(--navy-900)] shadow-[var(--shadow-elegant)]">
               <div className="grid lg:grid-cols-[0.78fr_1.22fr]">
@@ -413,7 +413,7 @@ export function PainManagementNycPage() {
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-border/50 bg-[color:var(--cream)] shadow-[var(--shadow-elegant)] sm:aspect-[5/6]">
                   <GeoImage
                     src={IMG.galleryInterior3}
-                    alt="Pain management clinic near me — Umbrella Health Lower Manhattan NYC"
+                    alt="Pain management clinic near me - Umbrella Health Lower Manhattan NYC"
                     fill
                     className="object-cover object-center"
                     sizes="(max-width: 1024px) 90vw, 45vw"
@@ -729,11 +729,11 @@ export function PainManagementNycPage() {
         </section>
       )}
 
-      {/* 6. Care partners — physical therapy */}
+      {/* 6. Care partners - physical therapy */}
       <CarePartnerSection
         eyebrow="Physical therapy specialty"
         heading="Rehab coordinated with your pain plan"
-        intro="When movement care belongs in your treatment plan, we coordinate with Sideline Physical Therapy — an independent rehab partner aligned with your Umbrella Health care."
+        intro="When movement care belongs in your treatment plan, we coordinate with Sideline Physical Therapy - an independent rehab partner aligned with your Umbrella Health care."
         specialtyHref={ROUTES.physicalTherapy}
       />
 
