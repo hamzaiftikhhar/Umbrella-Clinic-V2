@@ -329,19 +329,19 @@ export function PrimaryCareNycPage() {
             </h2>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
               Most labs go to a third-party. Ours don't. Your primary care physician orders, we
-              read, and the results feed directly into your care plan — no fax, no delay.
+              read, and the results feed directly into your care plan - no fax, no delay.
             </p>
           </Fade>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             {[
               {
                 title: "Biomarker & Lab Panels",
-                body: "Full lipid, hormonal, metabolic — mapped to your history.",
+                body: "Full lipid, hormonal, metabolic - mapped to your history.",
                 href: "/diagnostics/biomarkers",
               },
               {
                 title: "Imaging & Cardiac Testing",
-                body: "EKG, vascular ultrasound, and telemetry — read in-house.",
+                body: "EKG, vascular ultrasound, and telemetry - read in-house.",
                 href: "/diagnostics/imaging-cardiac",
               },
               {

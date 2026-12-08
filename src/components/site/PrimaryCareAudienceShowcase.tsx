@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 
 export interface AudienceSegment {
   id: string;
-  /** Short label for scroll timeline UI only — not a page heading. */
+  /** Short label for scroll timeline UI only - not a page heading. */
   navLabel: string;
   title: string;
   body: string;
