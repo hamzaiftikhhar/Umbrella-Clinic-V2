@@ -11,7 +11,7 @@ export const acceptingNewPatientsPost: BlogPost = {
   slug: BLOG_SLUGS.acceptingNewPatients,
   title: "How to Find a Primary Care Doctor in NYC Who Is Accepting New Patients?",
   subtitle:
-    "Compare availability, insurance, location, credentials, and services — then confirm new-patient openings directly with the practice.",
+    "Compare availability, insurance, location, credentials, and services - then confirm new-patient openings directly with the practice.",
   excerpt:
     "Looking for a primary care doctor in NYC accepting new patients? Learn how to compare doctors, insurance, availability, location, and services.",
   seoTitle: "Primary Care Doctor NYC Accepting New Patients | My Umbrella Health",
@@ -23,7 +23,7 @@ export const acceptingNewPatientsPost: BlogPost = {
   publishedAt: "2026-09-11",
   image: BLOG_IMAGES.acceptingNewPatients,
   imageAlt:
-    "Umbrella Health clinic on West 14th Street — primary care doctor in NYC accepting new patients",
+    "Umbrella Health clinic on West 14th Street - primary care doctor in NYC accepting new patients",
   author: "Umbrella Health",
   body: [
     {
@@ -53,7 +53,7 @@ export const acceptingNewPatientsPost: BlogPost = {
       type: "h2",
       heading: "What Is the Best Way to Find a Primary Care Doctor in NYC Accepting New Patients?",
       subtitle:
-        "Compare practices on availability, insurance, location, qualifications, and services — then confirm openings with the office.",
+        "Compare practices on availability, insurance, location, qualifications, and services - then confirm openings with the office.",
     },
     {
       type: "p",
@@ -289,7 +289,7 @@ export const acceptingNewPatientsPost: BlogPost = {
     },
     {
       type: "p",
-      text: "You should also consider whether the practice can support your healthcare needs as they change over time — including how often you should see a primary care doctor for preventive and chronic care follow-up.",
+      text: "You should also consider whether the practice can support your healthcare needs as they change over time - including how often you should see a primary care doctor for preventive and chronic care follow-up.",
       links: [
         {
           label: "how often you should see a primary care doctor",
@@ -715,7 +715,7 @@ export const acceptingNewPatientsPost: BlogPost = {
     {
       type: "h2",
       heading: "How Can You Find the Right Primary Care Doctor in NYC?",
-      subtitle: "Look beyond the first open slot — compare fit for long-term care.",
+      subtitle: "Look beyond the first open slot - compare fit for long-term care.",
     },
     {
       type: "p",
