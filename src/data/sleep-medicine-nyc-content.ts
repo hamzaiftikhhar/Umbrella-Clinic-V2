@@ -1,4 +1,4 @@
-/** SEO-approved copy for /specialties/sleep-medicine-services-nyc — do not edit without client approval. */
+/** SEO-approved copy for /specialties/sleep-medicine-services-nyc - do not edit without client approval. */
 
 export const SLEEP_MEDICINE_CLINIC_PHONE = "(347) 667-8272";
 
@@ -7,15 +7,15 @@ export const SLEEP_MEDICINE_NYC_SEO = {
   description:
     "Sleep Medicine Services NYC for sleep apnea, insomnia, snoring, narcolepsy, and other sleep disorders. Expert diagnosis, home sleep studies, and personalized treatment",
   heroImageAlt:
-    "Sleep medicine services NYC — best sleep clinic near me and sleep disorder center at Umbrella Health",
+    "Sleep medicine services NYC - best sleep clinic near me and sleep disorder center at Umbrella Health",
   conditionsImageAlt:
     "Somnologist near me evaluating sleep apnea and insomnia therapy near me at Umbrella Health",
   diagnosticsImageAlt:
-    "Home sleep studies at sleep clinics NYC — sleep medicine services at Umbrella Health",
+    "Home sleep studies at sleep clinics NYC - sleep medicine services at Umbrella Health",
   trustImageAlt:
     "Insomnia therapist and sleep coach near me providing personalized sleep medicine NYC care",
   locationImageAlt:
-    "Sleep disorder center Lower Manhattan — providence sleep medicine–quality care near Union Square",
+    "Sleep disorder center Lower Manhattan - providence sleep medicine–quality care near Union Square",
 } as const;
 
 export const SLEEP_MEDICINE_HERO = {
@@ -216,7 +216,7 @@ export const SLEEP_MEDICINE_FINAL_CTA = {
 export const SLEEP_MEDICINE_RELATED = {
   heading: "Explore Our Other Medical Specialties",
   intro:
-    "At Umbrella Health, we provide more than expert sleep medicine services. Our multidisciplinary team offers comprehensive healthcare across a range of specialties in our primary care NYC, making it easy to access coordinated, patient-centered care—all under one roof.",
+    "At Umbrella Health, we provide more than expert sleep medicine services. Our multidisciplinary team offers comprehensive healthcare across a range of specialties in our primary care NYC, making it easy to access coordinated, patient-centered care - all under one roof.",
   cards: [
     { label: "Primary Care NYC", routeKey: "primaryCare" as const },
     { label: "Neurology", routeKey: "neurology" as const },
