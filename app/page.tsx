@@ -8,7 +8,7 @@ import { buildPageSeo } from "@/lib/page-head";
 import { homePageSchemaGraph } from "@/lib/schema";
 import { PENDING_VERIFICATION } from "@/data/pending-verification";
 
-// Below-the-fold sections — deferred to reduce initial bundle parsed on mobile
+// Below-the-fold sections - deferred to reduce initial bundle parsed on mobile
 const ClinicalServicesGrid = dynamic(() =>
   import("@/components/site/ClinicalServicesGrid").then((m) => ({
     default: m.ClinicalServicesGrid,
