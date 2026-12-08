@@ -18,7 +18,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     const el = footerRef.current;
     if (!el) return;
 
-    // ResizeObserver fires asynchronously after layout — no forced synchronous reflow.
+    // ResizeObserver fires asynchronously after layout - no forced synchronous reflow.
     const ro = new ResizeObserver((entries) => {
       const h = entries[0]?.contentRect.height ?? 0;
       if (h > 0) setFooterHeight(Math.round(h));

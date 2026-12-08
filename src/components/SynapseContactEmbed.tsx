@@ -12,7 +12,7 @@ import {
 } from "@/lib/synapse-widget-appearance";
 
 const EMBED_SRC = getSynapseEmbedSrc();
-/** Height of Synapse's embedded header — cropped so the site owns the chrome. */
+/** Height of Synapse's embedded header - cropped so the site owns the chrome. */
 const EMBED_HEADER_PX = 69;
 
 /**
@@ -20,7 +20,7 @@ const EMBED_HEADER_PX = 69;
  * so the chat fills the viewport without nested scroll / clipped chrome.
  */
 export function SynapseContactEmbed() {
-  // Keep SSR + first client paint identical — hydrate from cache/API only in effects.
+  // Keep SSR + first client paint identical - hydrate from cache/API only in effects.
   const [look, setLook] = useState<WidgetAppearance>(WIDGET_APPEARANCE_FALLBACK);
   const [embedBlocked, setEmbedBlocked] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);
@@ -55,7 +55,7 @@ export function SynapseContactEmbed() {
           setEmbedBlocked(true);
         }
       } catch {
-        // Cross-origin — embed is loading normally.
+        // Cross-origin - embed is loading normally.
       }
     };
 
@@ -88,7 +88,7 @@ export function SynapseContactEmbed() {
         className="relative z-20 flex shrink-0 items-center gap-3 border-b border-border/60 bg-background px-4 py-3.5"
         style={{ borderTopLeftRadius: radiusPx, borderTopRightRadius: radiusPx }}
       >
-        {/* Backend avatar is often a data URL — next/image cannot optimize it. */}
+        {/* Backend avatar is often a data URL - next/image cannot optimize it. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={avatarSrc}

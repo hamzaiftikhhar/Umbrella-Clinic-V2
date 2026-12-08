@@ -138,7 +138,7 @@ export function SynapseChatWidget() {
           className="relative z-20 flex shrink-0 items-center gap-2.5 border-b border-slate-200 bg-white px-3.5 py-3"
           style={{ borderTopLeftRadius: radiusPx, borderTopRightRadius: radiusPx }}
         >
-          {/* Backend avatar is often a data URL — next/image cannot optimize it. */}
+          {/* Backend avatar is often a data URL - next/image cannot optimize it. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={avatarSrc}
@@ -194,7 +194,7 @@ export function SynapseChatWidget() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          aria-label={`${teaser} — open chat`}
+          aria-label={`${teaser} - open chat`}
           className="pointer-events-auto max-w-[260px] border border-slate-200/70 bg-white px-4 py-3 text-left text-[15px] font-medium leading-snug text-slate-800 shadow-[0_8px_24px_-12px_rgba(15,23,42,0.28)] transition-colors hover:border-slate-300"
           style={{ borderRadius: radiusPx }}
         >
