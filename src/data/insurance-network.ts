@@ -1,4 +1,4 @@
-/** In-network insurance carriers and plans (source: Zocdoc). Auto-generated — do not edit by hand. */
+/** In-network insurance carriers and plans (source: Zocdoc). Auto-generated - do not edit by hand. */
 export interface InsuranceCarrier {
   name: string;
   plans: string[];

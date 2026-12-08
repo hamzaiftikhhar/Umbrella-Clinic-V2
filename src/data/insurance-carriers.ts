@@ -1,4 +1,4 @@
-/** Insurance carrier directory for search (source: Zocdoc + carrier list). Auto-generated — do not edit by hand. */
+/** Insurance carrier directory for search (source: Zocdoc + carrier list). Auto-generated - do not edit by hand. */
 export const POPULAR_INSURANCE_CARRIERS = [
   "Aetna",
   "UnitedHealthcare",
