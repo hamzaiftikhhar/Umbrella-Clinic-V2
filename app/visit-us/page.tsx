@@ -17,7 +17,7 @@ import { SynapseContactEmbed } from "@/components/SynapseContactEmbed";
 import { ContactForm } from "@/components/site/ContactForm";
 
 const seo = buildPageSeo({
-  title: "Contact Us — Umbrella Health NYC | 32 West 14th Street",
+  title: "Contact Us - Umbrella Health NYC | 32 West 14th Street",
   description:
     "Visit Umbrella Health at 32 West 14th Street in Lower Manhattan. Hours, directions, accessibility, languages spoken, and how to get here by subway.",
   path: "/contact-us",
@@ -55,7 +55,7 @@ const facts: { iconKey: LucideIconKey; title: string; body: string }[] = [
 function Page() {
   return (
     <main>
-      {/* Clinic reception hero — full-quality geo-tagged WebP */}
+      {/* Clinic reception hero - full-quality geo-tagged WebP */}
       <section className="relative min-h-[min(88vh,820px)] overflow-hidden bg-background pt-24 sm:pt-28">
         <SeoImage
           altKey="clinicReceptionContact"
@@ -193,7 +193,7 @@ function Page() {
               <ul className="mt-6 space-y-2.5 text-sm leading-relaxed text-muted-foreground sm:mt-8 sm:space-y-3">
                 <li className="flex gap-2.5">
                   <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-primary" aria-hidden />
-                  General clinic questions only — never medical history or test results.
+                  General clinic questions only - never medical history or test results.
                 </li>
                 <li className="flex gap-2.5">
                   <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-primary" aria-hidden />
@@ -231,7 +231,7 @@ function Page() {
               eyebrow="AI assistant"
               title="Chat with"
               accent="Umbrella Health."
-              description="Ask about doctors, insurance, hours, and booking — the same assistant as the Chat button."
+              description="Ask about doctors, insurance, hours, and booking - the same assistant as the Chat button."
             />
             <SynapseContactEmbed />
           </div>
