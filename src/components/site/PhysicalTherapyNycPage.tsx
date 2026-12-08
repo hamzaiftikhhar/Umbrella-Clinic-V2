@@ -93,6 +93,7 @@ export function PhysicalTherapyNycPage() {
                     alt={PT_NYC_SEO.heroImageAlt}
                     fill
                     priority
+                    unoptimized
                     className="object-cover object-center"
                     sizes="(max-width: 1024px) 100vw, 48vw"
                   />
@@ -113,6 +114,7 @@ export function PhysicalTherapyNycPage() {
                     src={IMG.physicalTherapyNeck}
                     alt={PT_NYC_SEO.neckImageAlt}
                     fill
+                    unoptimized
                     className="object-cover object-center"
                     sizes="(max-width: 1024px) 100vw, 36vw"
                   />
@@ -175,6 +177,7 @@ export function PhysicalTherapyNycPage() {
                     src={IMG.physicalTherapyManual}
                     alt={PT_NYC_SEO.manualImageAlt}
                     fill
+                    unoptimized
                     className="object-cover object-center"
                     sizes="(max-width: 1024px) 100vw, 42vw"
                   />
@@ -242,6 +245,7 @@ export function PhysicalTherapyNycPage() {
                     src={IMG.physicalTherapyGuided}
                     alt={PT_NYC_SEO.guidedImageAlt}
                     fill
+                    unoptimized
                     className="object-cover object-center"
                     sizes="(max-width: 1024px) 100vw, 36vw"
                   />
