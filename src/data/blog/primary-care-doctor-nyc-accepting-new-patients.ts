@@ -38,7 +38,7 @@ export const acceptingNewPatientsPost: BlogPost = {
       type: "p",
       text: "For patients in Lower Manhattan, Umbrella Health provides adult primary care with access to preventive care, annual physicals, sick visits, chronic condition management, diagnostic testing, and specialist care.",
       links: [
-        { label: "primary care", href: ROUTES.primaryCare },
+        { label: "primary care doctor NYC", href: ROUTES.primaryCare },
         { label: "diagnostic testing", href: ROUTES.diagnostics },
       ],
     },
