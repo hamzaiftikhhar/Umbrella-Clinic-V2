@@ -8,17 +8,19 @@ export const SITE_PHONE = "(347) 667-8272";
 export const SITE_EMAIL = "info@myumbrellahealth.com";
 export const SITE_ADDRESS = "32 West 14th Street, New York, NY 10011";
 
-/** Official clinic social profiles - used in schema and footer. */
+/** Official clinic social profiles - used in schema, footer, and Follow Us. */
 export const CLINIC_SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/profile.php?id=61590819788355",
   instagram: "https://www.instagram.com/umbrellahealth.nyc/",
   tiktok: "https://www.tiktok.com/@umbrella.health",
+  linkedin: "https://www.linkedin.com/company/umbrella-health",
 } as const;
 
 export const CLINIC_SOCIAL_SAME_AS = [
   CLINIC_SOCIAL_LINKS.facebook,
   CLINIC_SOCIAL_LINKS.instagram,
   CLINIC_SOCIAL_LINKS.tiktok,
+  CLINIC_SOCIAL_LINKS.linkedin,
 ] as const;
 
 /** Google Maps place for Umbrella Health - 32 West 14th Street, NYC. */
