@@ -20,6 +20,7 @@ export default function robots(): MetadataRoute.Robots {
     "/weight-loss-glp1",
     "/specialties/medical-weight-loss-nyc",
     "/specialties/sleep-medicine-nyc",
+    "/specialties/primary-care-nyc",
     // Fake search URLs from old SearchAction
     "/*?*s=",
     "/*?*q=",
