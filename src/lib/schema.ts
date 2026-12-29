@@ -26,7 +26,7 @@ import {
 } from "@/data/medical-spa-nyc-content";
 import { NEUROLOGIST_NYC_FAQS } from "@/data/neurologist-nyc-content";
 import { ROUTES } from "@/data/site-architecture";
-import { SITE_FAQS } from "@/data/site-content";
+import { HOME_FAQS, HOME_SEO } from "@/data/homepage-nyc-content";
 import {
   CLINIC_HOURS_PENDING_VERIFICATION,
   CLINIC_OPENING_HOURS,
@@ -400,114 +400,56 @@ export function specialtyPageSchemaGraph(
   return { "@context": "https://schema.org", "@graph": graph };
 }
 
-const PRIMARY_CARE_SCHEMA_PATH = "/specialties/primary-care-nyc";
+const PRIMARY_CARE_SCHEMA_PATH = ROUTES.primaryCare;
+const PRIMARY_CARE_SCHEMA_DATE_MODIFIED = "2026-12-28";
 const NEUROLOGIST_NYC_SCHEMA_PATH = ROUTES.neurology;
 
-/** Structured data graph for the Primary Care NYC landing page. */
+/** Structured data graph for the Primary Care Doctor NYC landing page. */
 export function primaryCareNycPageSchemaGraph() {
   const pageUrl = absoluteUrl(PRIMARY_CARE_SCHEMA_PATH);
   const serviceId = `${pageUrl}#service`;
   const webpageId = `${pageUrl}#webpage`;
+  const breadcrumbId = `${pageUrl}#breadcrumb`;
+  const catalogId = `${pageUrl}#catalog`;
+  const imageId = `${pageUrl}#primaryimage`;
   const faqId = `${pageUrl}#faq`;
+  const heroImageUrl = absoluteUrl("/images/primary-care-nyc.webp");
 
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
-        "@id": ORGANIZATION_ID,
-        name: SITE_NAME,
-        url: absoluteUrl("/"),
-        logo: { "@id": LOGO_SCHEMA_ID },
-      },
-      imageObjectSchema(SITE_LOGO, "Umbrella Health primary care NYC logo", LOGO_SCHEMA_ID),
-      {
-        "@type": "MedicalClinic",
-        "@id": CLINIC_SCHEMA_ID,
-        name: SITE_NAME,
-        url: absoluteUrl("/"),
-        parentOrganization: { "@id": ORGANIZATION_ID },
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "32 West 14th Street",
-          addressLocality: "New York",
-          addressRegion: "NY",
-          postalCode: "10011",
-          addressCountry: "US",
-        },
-        geo: geoCoordinatesSchema(),
-        telephone: PRIMARY_CARE_CLINIC_PHONE_SCHEMA,
-        email: PRIMARY_CARE_CLINIC_EMAIL,
-        medicalSpecialty: ["PrimaryCare", "InternalMedicine", "PreventiveMedicine"],
-      },
-      {
-        "@type": "Service",
-        "@id": serviceId,
-        name: "Primary Care Doctor in New York City",
-        serviceType: "Primary Care",
-        provider: { "@id": CLINIC_SCHEMA_ID },
-        areaServed: [
-          { "@type": "City", name: "New York" },
-          { "@type": "Place", name: "Lower Manhattan" },
-          { "@type": "Place", name: "Union Square" },
-          { "@type": "Place", name: "Chelsea" },
-          { "@type": "Place", name: "Greenwich Village" },
-          { "@type": "Place", name: "Flatiron District" },
-          { "@type": "Place", name: "SoHo" },
-          { "@type": "Place", name: "Gramercy" },
-          { "@type": "Place", name: "East Village" },
-          { "@type": "Place", name: "West Village" },
-        ],
-        hasOfferCatalog: {
-          "@type": "OfferCatalog",
-          name: "Primary Care Services",
-          itemListElement: [
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Annual Physical Exams" },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Preventive Care" },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Women's Primary Care" },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Men's Primary Care" },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "LGBTQ+ Primary Care" },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Transgender Primary Care" },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Concierge Primary Care" },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Chronic Disease Management" },
-            },
-          ],
-        },
-      },
-      {
         "@type": "MedicalWebPage",
         "@id": webpageId,
         url: pageUrl,
-        name: "Primary Care Doctor in New York City",
+        name: "Primary Care Doctor NYC | Same-Day Visits | Umbrella Health",
+        description:
+          "Primary care doctor NYC at 32 West 14th Street, Manhattan. Board-certified physicians for annual physicals, preventive care and same-day sick visits.",
+        inLanguage: "en-US",
         isPartOf: { "@id": `${SITE_URL}/#website` },
+        publisher: { "@id": ORGANIZATION_ID },
         about: { "@id": serviceId },
         mainEntity: { "@id": serviceId },
+        breadcrumb: { "@id": breadcrumbId },
+        primaryImageOfPage: { "@id": imageId },
+        dateModified: PRIMARY_CARE_SCHEMA_DATE_MODIFIED,
+        specialty: "PrimaryCare",
+        audience: {
+          "@type": "MedicalAudience",
+          audienceType: "Patient",
+        },
+      },
+      {
+        "@type": "ImageObject",
+        "@id": imageId,
+        url: heroImageUrl,
+        contentUrl: heroImageUrl,
+        caption:
+          "Primary care doctor NYC with an adult patient at Umbrella Health, Lower Manhattan",
       },
       {
         "@type": "BreadcrumbList",
+        "@id": breadcrumbId,
         itemListElement: [
           {
             "@type": "ListItem",
@@ -518,22 +460,118 @@ export function primaryCareNycPageSchemaGraph() {
           {
             "@type": "ListItem",
             position: 2,
-            name: "Primary Care",
+            name: "Primary Care Doctor NYC",
             item: pageUrl,
           },
         ],
       },
       {
-        "@type": "FAQPage",
-        "@id": faqId,
-        mainEntity: faqMainEntity(PRIMARY_CARE_FAQS),
+        "@type": "Service",
+        "@id": serviceId,
+        name: "Primary Care Doctor NYC",
+        serviceType: "Primary Care",
+        description:
+          "Primary care doctor NYC at 32 West 14th Street, Manhattan. Board-certified physicians for annual physicals, preventive care and same-day sick visits.",
+        url: pageUrl,
+        provider: { "@id": CLINIC_SCHEMA_ID },
+        areaServed: [
+          { "@type": "City", name: "New York City" },
+          { "@type": "Place", name: "Manhattan" },
+          { "@type": "Place", name: "Lower Manhattan" },
+          { "@type": "Place", name: "Union Square" },
+          { "@type": "Place", name: "Greenwich Village" },
+          { "@type": "Place", name: "Chelsea" },
+          { "@type": "Place", name: "Flatiron District" },
+          { "@type": "Place", name: "SoHo" },
+          { "@type": "Place", name: "NoHo" },
+          { "@type": "Place", name: "Gramercy" },
+          { "@type": "Place", name: "East Village" },
+          { "@type": "Place", name: "West Village" },
+          { "@type": "Place", name: "Midtown Manhattan" },
+        ],
+        audience: {
+          "@type": "PeopleAudience",
+          audienceType: "Adults",
+        },
+        hasOfferCatalog: { "@id": catalogId },
       },
       {
-        "@type": "WebSite",
-        "@id": `${SITE_URL}/#website`,
-        url: absoluteUrl("/"),
-        name: SITE_NAME,
-        publisher: { "@id": ORGANIZATION_ID },
+        "@type": "OfferCatalog",
+        "@id": catalogId,
+        name: "Primary Care Services",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Annual Physical Exams" } },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "Preventive Health Screenings" },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "Sick Visits for Common Illnesses" },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Diabetes, Hypertension and Cholesterol Management",
+            },
+          },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Women's Primary Care" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Men's Primary Care" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "LGBTQ+ Primary Care" } },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "Transgender Primary Care" },
+          },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Concierge Primary Care" } },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "Vaccinations and Immunizations" },
+          },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Laboratory Testing" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Medication Management" } },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "Weight Management and Nutrition Counseling" },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "Specialist Referrals and Coordinated Care" },
+          },
+        ],
+      },
+      {
+        "@type": "Physician",
+        "@id": `${absoluteUrl("/our-physicians/dr-cale-li")}#physician`,
+        name: "Dr. Cale Li",
+        url: absoluteUrl("/our-physicians/dr-cale-li"),
+        jobTitle: "Internal Medicine Physician",
+        image: absoluteUrl("/images/dr-cale-li.webp"),
+        worksFor: { "@id": CLINIC_SCHEMA_ID },
+      },
+      {
+        "@type": "Physician",
+        "@id": `${absoluteUrl("/our-physicians/dr-rajat-lamington")}#physician`,
+        name: "Dr. Rajat Lamington",
+        url: absoluteUrl("/our-physicians/dr-rajat-lamington"),
+        jobTitle: "Family Medicine and Interventional Pain Physician",
+        image: absoluteUrl("/images/dr-rajat-lamington-primary-care-nyc.webp"),
+        worksFor: { "@id": CLINIC_SCHEMA_ID },
+      },
+      {
+        "@type": "Physician",
+        "@id": `${absoluteUrl("/our-physicians/dr-bhavana-sunkara")}#physician`,
+        name: "Dr. Bhavana Sunkara",
+        url: absoluteUrl("/our-physicians/dr-bhavana-sunkara"),
+        jobTitle: "Primary Care and Family Medicine Physician",
+        image: absoluteUrl("/images/dr-bhavana-sunkara-primary-care-nyc.webp"),
+        worksFor: { "@id": CLINIC_SCHEMA_ID },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": faqId,
+        isPartOf: { "@id": webpageId },
+        mainEntity: faqMainEntity(PRIMARY_CARE_FAQS),
       },
     ],
   };
@@ -2481,6 +2519,9 @@ const HOME_SERVICE_CATALOG = [
   { name: "Medical Spa NYC", path: ROUTES.medicalSpa },
 ] as const;
 
+const HOME_HERO_IMAGE_PATH = "/images/dr-rajat-lamington-hero-section-nyc.webp";
+const HOME_CLINIC_LANGUAGES = ["English", "Spanish", "Mandarin", "Hindi", "Russian"] as const;
+
 /** Combined entity graph for the homepage. */
 export function homePageSchemaGraph() {
   return {
@@ -2492,32 +2533,61 @@ export function homePageSchemaGraph() {
         name: SITE_NAME,
         url: absoluteUrl("/"),
         logo: { "@id": LOGO_SCHEMA_ID },
-        description: "Primary Care & Specialists in NYC.",
+        image: { "@id": HERO_IMAGE_SCHEMA_ID },
+        description:
+          "Primary care NYC and specialists under one roof at 32 West 14th Street, near Union Square.",
         telephone: SITE_PHONE_SCHEMA,
         email: SITE_EMAIL,
+        address: postalAddressSchema(),
         sameAs: [...CLINIC_SOCIAL_SAME_AS],
       },
       {
-        "@type": "MedicalClinic",
+        "@type": ["MedicalClinic", "MedicalOrganization"],
         "@id": CLINIC_SCHEMA_ID,
         name: SITE_NAME,
+        alternateName: "Umbrella Health NYC",
         url: absoluteUrl("/"),
+        description:
+          "Primary care NYC and specialists under one roof, including cardiology, neurology, sleep medicine, pain management, physical therapy, medical weight loss, and diagnostic testing.",
         parentOrganization: { "@id": ORGANIZATION_ID },
-        address: postalAddressSchema(),
-        geo: geoCoordinatesSchema(),
+        logo: { "@id": LOGO_SCHEMA_ID },
+        image: [absoluteUrl(HOME_HERO_IMAGE_PATH), absoluteUrl("/images/primary-care-nyc.webp")],
         telephone: SITE_PHONE_SCHEMA,
         email: SITE_EMAIL,
+        address: postalAddressSchema(),
+        geo: geoCoordinatesSchema(),
+        hasMap: CLINIC_GOOGLE_MAPS_URL,
         ...(clinicOpeningHoursSpecification()
           ? { openingHoursSpecification: clinicOpeningHoursSpecification() }
           : {}),
+        areaServed: [
+          { "@type": "City", name: "New York City" },
+          { "@type": "Place", name: "Manhattan" },
+          { "@type": "Place", name: "Union Square" },
+          { "@type": "Place", name: "Greenwich Village" },
+          { "@type": "Place", name: "Flatiron District" },
+          { "@type": "Place", name: "Chelsea" },
+          { "@type": "Place", name: "West Village" },
+        ],
         medicalSpecialty: [
           "PrimaryCare",
           "InternalMedicine",
           "Cardiovascular",
-          "Neurology",
+          "Neurologic",
           "SleepMedicine",
         ],
+        availableService: { "@id": CATALOG_SCHEMA_ID },
         hasOfferCatalog: { "@id": CATALOG_SCHEMA_ID },
+        isAcceptingNewPatients: true,
+        availableLanguage: [...HOME_CLINIC_LANGUAGES],
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: SITE_PHONE_SCHEMA,
+          email: SITE_EMAIL,
+          contactType: "appointments",
+          areaServed: "US",
+          availableLanguage: [...HOME_CLINIC_LANGUAGES],
+        },
       },
       {
         "@type": "OfferCatalog",
@@ -2537,27 +2607,41 @@ export function homePageSchemaGraph() {
         "@id": `${SITE_URL}/#website`,
         url: absoluteUrl("/"),
         name: SITE_NAME,
+        inLanguage: "en-US",
         publisher: { "@id": ORGANIZATION_ID },
       },
       {
         "@type": "WebPage",
         "@id": HOMEPAGE_SCHEMA_ID,
         url: absoluteUrl("/"),
-        name: "Primary Care & Specialists in NYC",
+        name: HOME_SEO.title,
+        description: HOME_SEO.description,
+        inLanguage: "en-US",
+        dateModified: "2026-12-29",
         isPartOf: { "@id": `${SITE_URL}/#website` },
         about: { "@id": CLINIC_SCHEMA_ID },
         primaryImageOfPage: { "@id": HERO_IMAGE_SCHEMA_ID },
+        mainEntity: { "@id": CLINIC_SCHEMA_ID },
       },
-      imageObjectSchema(SITE_LOGO, "Umbrella Health primary care NYC logo", LOGO_SCHEMA_ID),
-      imageObjectSchema(
-        HERO_IMAGE_PATH,
-        "Primary care & specialists in NYC Umbrella Health clinic",
-        HERO_IMAGE_SCHEMA_ID,
-      ),
+      {
+        "@type": "ImageObject",
+        "@id": LOGO_SCHEMA_ID,
+        contentUrl: absoluteUrl(SITE_LOGO),
+        url: absoluteUrl(SITE_LOGO),
+        caption: "Umbrella Health primary care NYC logo",
+      },
+      {
+        "@type": "ImageObject",
+        "@id": HERO_IMAGE_SCHEMA_ID,
+        contentUrl: absoluteUrl(HOME_HERO_IMAGE_PATH),
+        url: absoluteUrl(HOME_HERO_IMAGE_PATH),
+        caption: "Primary care NYC at Umbrella Health near Union Square",
+      },
       {
         "@type": "FAQPage",
         "@id": HOMEPAGE_FAQ_SCHEMA_ID,
-        mainEntity: faqMainEntity(SITE_FAQS),
+        isPartOf: { "@id": HOMEPAGE_SCHEMA_ID },
+        mainEntity: faqMainEntity(HOME_FAQS),
       },
     ],
   };
@@ -2575,7 +2659,7 @@ export function schemaDebugBundle() {
     service: medicalServiceSchema({
       name: "Primary Care in Lower Manhattan",
       description: "Comprehensive primary care at Umbrella Health NYC.",
-      path: "/specialties/primary-care-nyc",
+      path: ROUTES.primaryCare,
       serviceType: "Primary Care",
     }),
     aggregateRating: aggregateRatingSchema(),
