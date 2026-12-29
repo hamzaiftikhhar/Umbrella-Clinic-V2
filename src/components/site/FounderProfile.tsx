@@ -4,7 +4,6 @@ import { Link } from "@/components/AppLink";
 import { Container } from "./primitives/Container";
 import { PremiumIcon } from "./primitives/IconBadge";
 import { IMG } from "@/data/images";
-import { getImageAlt } from "@/data/image-seo";
 import type { LucideIconKey } from "@/components/icons/icon-keys";
 
 const credentials: {
@@ -44,7 +43,7 @@ export function FounderProfile() {
               <div className="relative h-full w-full overflow-hidden rounded-full border border-border/40 shadow-[var(--shadow-card)]">
                 <GeoImage
                   src={IMG.premiumDoctorPortrait}
-                  alt={getImageAlt("founder")}
+                  alt="Dr. Rajat Lamington, founding physician at Umbrella Health NYC"
                   fill
                   className="object-cover object-top"
                   sizes="(max-width: 768px) 80vw, (max-width: 1024px) 448px, 512px"
@@ -69,12 +68,12 @@ export function FounderProfile() {
               id="founder-heading"
               className="font-display text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.02em] text-foreground sm:text-5xl"
             >
-              Physician-led care that <span className="text-primary">puts you first.</span>
+              Physician-Led Primary Care That <span className="text-primary">Puts You First</span>
             </h2>
             <p className="mt-6 text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Dr. Rajat Lamington founded Umbrella Health to create a more connected model of
-              healthcare, one where primary care, specialty medicine, and diagnostics work together
-              to deliver better outcomes.
+              Dr. Rajat Lamington founded Umbrella Health to build a more connected model of
+              healthcare, where primary care in NYC, specialty medicine, and diagnostics work
+              together for better outcomes.
             </p>
 
             <ul className="mt-10 space-y-5">
