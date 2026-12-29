@@ -28,7 +28,7 @@ interface OrbitService extends ServiceSeed {
 }
 
 const innerRingSeeds: ServiceSeed[] = [
-  { name: "Primary Care", image: IMG.consult, href: "/specialties/primary-care-nyc" },
+  { name: "Primary Care", image: IMG.consult, href: ROUTES.primaryCare },
   { name: "Cardiology", image: IMG.cardiologyHeartModel, href: "/specialties/cardiologist-nyc" },
   { name: "Neurology", image: IMG.neurologyBrainModel, href: "/specialties/neurologist-nyc" },
   { name: "Sleep Medicine", image: IMG.sleepStudy, href: ROUTES.sleepMedicine },
@@ -111,7 +111,13 @@ function OrbitItem({ service }: { service: OrbitService }) {
         className="group flex w-[4.75rem] flex-col items-center outline-none"
       >
         <div className="orbit-sphere relative h-[3.25rem] w-[3.25rem] shrink-0 overflow-hidden rounded-full ring-2 ring-white transition-all duration-500 ease-out group-hover:-translate-y-1.5 group-hover:scale-110 group-hover:ring-primary/30 sm:h-[3.75rem] sm:w-[3.75rem]">
-          <GeoImage src={service.image} alt="" fill className="object-cover" sizes="64px" />
+          <GeoImage
+            src={service.image}
+            alt={`${service.name} at Umbrella Health NYC`}
+            fill
+            className="object-cover"
+            sizes="64px"
+          />
           <div className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-br from-white/50 via-transparent to-black/35" />
         </div>
         <span className="orbit-label mt-1.5 w-full text-center text-[8px] font-semibold uppercase leading-[1.25] tracking-[0.1em] text-muted-foreground transition-colors duration-500 group-hover:text-primary sm:text-[9px] sm:tracking-[0.12em]">
@@ -122,7 +128,7 @@ function OrbitItem({ service }: { service: OrbitService }) {
   );
 }
 
-export function CareDiagram() {
+export function CareDiagram({ variant = "default" }: { variant?: "default" | "home" }) {
   return (
     <section
       id="how"
@@ -148,9 +154,9 @@ export function CareDiagram() {
               <span className="font-light italic text-primary">One Umbrella.</span>
             </h2>
             <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Your primary care physician, specialists, diagnostics, and preventive health strategy
-              all work from the same information. Every test, every result, and every decision stays
-              connected, so your care moves faster and makes more sense.
+              {variant === "home"
+                ? "Your primary care team, specialists, diagnostics, and preventive health plan all work from the same record. Every test, every result, and every decision stays connected, so your primary care in NYC moves faster and makes more sense."
+                : "Your primary care physician, specialists, diagnostics, and preventive health strategy all work from the same information. Every test, every result, and every decision stays connected, so your care moves faster and makes more sense."}
             </p>
             <div className="mt-6 sm:mt-7">
               <BookButton>Book Your First Visit with Us</BookButton>
