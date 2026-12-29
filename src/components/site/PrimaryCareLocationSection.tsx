@@ -2,7 +2,7 @@
 
 import { GeoImage } from "./primitives/GeoImage";
 import { motion, useReducedMotion } from "framer-motion";
-import { ExternalLink, MapPin, Phone } from "lucide-react";
+import { Clock, ExternalLink, MapPin, Navigation, Phone } from "lucide-react";
 import { Container } from "./primitives/Container";
 import { IMG } from "@/data/images";
 import {
@@ -183,6 +183,37 @@ export function PrimaryCareLocationSection() {
                 </li>
               ))}
             </ul>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-40px" }}
+          transition={{ duration: 0.55, delay: 0.08, ease: EASE }}
+          className="mt-10 grid gap-6 sm:grid-cols-2"
+        >
+          <div className="rounded-2xl border border-border/50 bg-[color:var(--cream)]/60 p-6">
+            <div className="flex items-start gap-3">
+              <Clock className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden />
+              <div>
+                <p className="text-sm font-semibold text-foreground">Hours</p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {PRIMARY_CARE_LOCATION.hours}
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="rounded-2xl border border-border/50 bg-[color:var(--cream)]/60 p-6">
+            <div className="flex items-start gap-3">
+              <Navigation className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden />
+              <div>
+                <p className="text-sm font-semibold text-foreground">Getting here</p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {PRIMARY_CARE_LOCATION.gettingHere}
+                </p>
+              </div>
+            </div>
           </div>
         </motion.div>
       </Container>
