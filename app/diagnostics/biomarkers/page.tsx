@@ -65,7 +65,7 @@ export default function RoutePage() {
               {
                 title: "Primary Care",
                 description: "Build a baseline that holds up.",
-                to: "/specialties/primary-care-nyc",
+                to: "/primary-care-doctor-nyc",
               },
               {
                 title: "Longevity programs",
