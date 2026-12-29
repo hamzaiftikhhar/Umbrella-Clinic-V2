@@ -42,7 +42,7 @@ export const FOOTER_DESCRIPTION =
 export const FEATURED_SERVICE_COPY = {
   title: "Medical Weight Loss, Backed By Data",
   description:
-    "Sustainable weight loss starts with understanding your metabolism. Our physician-led GLP-1 programs combine medical supervision, advanced testing, and ongoing support to help you achieve lasting results, not quick fixes.",
+    "Sustainable weight loss starts with understanding your metabolism. Our physician-led GLP-1 programs that combine medical supervision, advanced testing, and ongoing support to help you reach lasting results, not quick fixes.",
   cta: "Explore Weight Loss Programs",
   href: "/specialties/medical-weight-loss-clinic-nyc",
 } as const;
