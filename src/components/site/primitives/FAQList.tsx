@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import {
   Accordion,
   AccordionContent,
@@ -8,6 +9,7 @@ import {
 export interface QA {
   q: string;
   a: string;
+  richAnswer?: ReactNode;
 }
 
 export function FAQList({ items }: { items: QA[] }) {
@@ -19,7 +21,7 @@ export function FAQList({ items }: { items: QA[] }) {
             {item.q}
           </AccordionTrigger>
           <AccordionContent className="text-sm leading-relaxed text-muted-foreground">
-            {item.a}
+            {item.richAnswer ?? item.a}
           </AccordionContent>
         </AccordionItem>
       ))}
