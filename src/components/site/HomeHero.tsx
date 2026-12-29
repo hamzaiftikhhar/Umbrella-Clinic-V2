@@ -6,7 +6,6 @@ import { HomeHeroSatisfactionBadge } from "./HomeHeroSatisfactionBadge";
 import { HomeHeroSpecialtySelect } from "./HomeHeroSpecialtySelect";
 import { PremiumIcon } from "./primitives/IconBadge";
 import { IMG } from "@/data/images";
-import { getImageAlt } from "@/data/image-seo";
 import { PHYSICIANS } from "@/data/physicians";
 import { BOOKING_URL } from "@/lib/site";
 import { PENDING_VERIFICATION } from "@/data/pending-verification";
@@ -35,7 +34,7 @@ export function HomeHero() {
     >
       <GeoImage
         src={IMG.homepageDoctorHero}
-        alt={getImageAlt("drRajatHero")}
+        alt="Primary care NYC at Umbrella Health near Union Square"
         fill
         priority
         fetchPriority="high"
@@ -58,19 +57,21 @@ export function HomeHero() {
           <div className="max-w-xl">
             <p className="inline-flex items-center gap-2 rounded-full border border-border/50 bg-card/90 px-3.5 py-1.5 text-[11px] font-medium text-muted-foreground shadow-sm backdrop-blur-sm sm:text-xs">
               <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-success" aria-hidden />
-              Verified multispecialty care · NYC
+              Specialists and Primary care in NYC
             </p>
 
             <h1
               id="hero-heading"
               className="font-display mt-5 text-balance text-[2.15rem] font-medium leading-[1.05] tracking-[-0.02em] text-foreground sm:text-5xl lg:text-[3.15rem]"
             >
-              Primary Care & Specialists in <span className="text-primary">NYC</span>
+              Primary Care NYC and Specialists near{" "}
+              <span className="text-primary">Union Square</span>
             </h1>
 
             <p className="mt-4 max-w-md text-pretty text-base font-normal leading-relaxed text-muted-foreground sm:text-[1.05rem]">
-              Expert primary care, board-certified specialists, and advanced diagnostics - all under
-              one roof in Lower Manhattan.
+              Umbrella Health offers primary care NYC patients trust, with board-certified
+              specialists and advanced diagnostics under one roof at 32 West 14th Street, steps from
+              Union Square.
             </p>
 
             <form
