@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { FollowUsSection } from "@/components/site/FollowUsSection";
 
 /**
  * Prevents layout shift before footer is measured on desktop.
@@ -43,6 +44,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       */}
       <div className="relative z-10 isolate flex-1 overflow-x-clip bg-background md:flex-none md:min-h-screen md:mb-[var(--footer-h)]">
         {children}
+        <FollowUsSection />
       </div>
 
       <div
