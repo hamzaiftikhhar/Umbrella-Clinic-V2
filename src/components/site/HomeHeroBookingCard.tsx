@@ -55,7 +55,7 @@ export function HomeHeroBookingCard() {
           >
             <GeoImage
               src={physician.image}
-              alt={physician.name}
+              alt={`${physician.name}, Umbrella Health NYC physician`}
               fill
               className="object-cover object-top"
               sizes="44px"
@@ -65,7 +65,8 @@ export function HomeHeroBookingCard() {
       </div>
 
       <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-        {PHYSICIANS.length} board-certified physicians accepting patients in Lower Manhattan.
+        {PHYSICIANS.length} board-certified physicians accepting new patients for primary care in
+        NYC.
       </p>
 
       <a
