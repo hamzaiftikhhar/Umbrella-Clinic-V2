@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/specialties/primary-care-nyc",
+        destination: "/primary-care-doctor-nyc",
+        statusCode: 301,
+      },
+      {
         source: "/our-physicians",
         destination: "/our-team",
         permanent: true,
