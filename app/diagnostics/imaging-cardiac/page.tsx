@@ -70,7 +70,7 @@ export default function RoutePage() {
               {
                 title: "Primary Care",
                 description: "Integrated annual physicals.",
-                to: "/specialties/primary-care-nyc",
+                to: "/primary-care-doctor-nyc",
               },
               {
                 title: "Sample report",
