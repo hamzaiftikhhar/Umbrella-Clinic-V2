@@ -2,7 +2,7 @@
 export const ROUTES = {
   home: "/",
   specialtiesHub: "/specialties",
-  primaryCare: "/specialties/primary-care-nyc",
+  primaryCare: "/primary-care-doctor-nyc",
   cardiology: "/specialties/cardiologist-nyc",
   neurology: "/specialties/neurologist-nyc",
   sleepMedicine: "/specialties/sleep-medicine-services-nyc",
