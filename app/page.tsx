@@ -41,13 +41,18 @@ const HomeFAQ = dynamic(() =>
 const GalleryBanner = dynamic(() =>
   import("@/components/site/primitives/GalleryBanner").then((m) => ({ default: m.GalleryBanner })),
 );
+const HomePrimaryCareGuides = dynamic(() =>
+  import("@/components/site/HomePrimaryCareGuides").then((m) => ({
+    default: m.HomePrimaryCareGuides,
+  })),
+);
 const BookButton = dynamic(() =>
   import("@/components/site/primitives/BookButton").then((m) => ({ default: m.BookButton })),
 );
 
-const TITLE = "Primary Care & Specialists NYC | Umbrella Health";
+const TITLE = "Primary Care NYC & Specialists | Umbrella Health Manhattan";
 const DESCRIPTION =
-  "Find primary care doctors and board-certified specialists in NYC at Umbrella Health. Get personalized care, advanced diagnostics, and same-day visits.";
+  "Primary care NYC and specialists under one roof at Umbrella Health, 32 West 14th Street near Union Square. Book a same-day visit today.";
 
 const seo = buildPageSeo({
   title: TITLE,
@@ -55,15 +60,21 @@ const seo = buildPageSeo({
   path: "/",
   keywords: [
     "primary care NYC",
-    "primary care doctors Lower Manhattan",
+    "primary care near Union Square",
+    "NYC primary care",
+    "primary care in NYC",
+    "primary care New York",
+    "primary care Manhattan",
+    "medical clinic Manhattan",
+    "primary care clinic NYC",
+    "Umbrella Health NYC",
     "multispecialty clinic NYC",
     "board certified physicians NYC",
     "GLP-1 weight loss NYC",
-    "longevity medicine NYC",
     "in-house diagnostics NYC",
   ],
   geo: true,
-  ogImage: IMG.homepageHero,
+  ogImage: IMG.homepageDoctorHero,
 });
 
 export const metadata = seo.metadata;
@@ -77,15 +88,16 @@ export default function HomePage() {
         <InsuranceLogoBar />
         <LocationBanner />
         <ClinicalServicesGrid />
-        <CareDiagram />
+        <HomePrimaryCareGuides />
+        <CareDiagram variant="home" />
         <UmbrellaDifference />
         <StatCallout
           stat={PENDING_VERIFICATION.firstVisitFiveStarPercent}
-          title="of members rate their care 5 stars after their first visit."
-          description="Multispecialty care, advanced diagnostics, and a team that knows your history, not just your appointment slot."
+          title="92% of members rate their care 5 stars after their first visit."
+          description="Primary care NYC patients get multispecialty care, advanced diagnostics, and a team that knows their history, not just their appointment slot."
           cta={<BookButton>Book Appointment</BookButton>}
           image={IMG.patientReviewsHero}
-          imageAlt="Patient rating care 5 stars after visit at Umbrella Health NYC"
+          imageAlt="Patients at our medical clinic NYC, Umbrella Health"
         />
         <Testimonials />
         <FounderProfile />
