@@ -14,12 +14,19 @@ import {
 } from "@/components/ui/carousel";
 
 import { IMG } from "@/data/images";
-import { getImageAlt } from "@/data/image-seo";
-
 const GALLERY_IMAGES = [
-  { src: IMG.galleryInterior1, altKey: "galleryInterior1" as const },
-  { src: IMG.galleryInterior2, altKey: "galleryInterior2" as const },
-  { src: IMG.galleryInterior3, altKey: "galleryInterior3" as const },
+  {
+    src: IMG.galleryInterior1,
+    alt: "Primary care clinic NYC exam room at Umbrella Health",
+  },
+  {
+    src: IMG.galleryInterior2,
+    alt: "Medical clinic Manhattan interior at Umbrella Health",
+  },
+  {
+    src: IMG.galleryInterior3,
+    alt: "Primary care and specialists in NYC at Umbrella Health",
+  },
 ] as const;
 
 /** Homepage “Our space” - approved carousel layout with clinic photography */
@@ -32,12 +39,12 @@ export function GalleryBanner() {
         <div className="relative overflow-hidden rounded-[2rem] border border-border/60 shadow-[var(--shadow-card)]">
           <Carousel plugins={[plugin.current]} className="w-full" opts={{ loop: true }}>
             <CarouselContent>
-              {GALLERY_IMAGES.map(({ src, altKey }) => (
+              {GALLERY_IMAGES.map(({ src, alt }) => (
                 <CarouselItem key={src}>
                   <div className="relative h-[360px] w-full sm:h-[420px]">
                     <GeoImage
                       src={src}
-                      alt={getImageAlt(altKey)}
+                      alt={alt}
                       fill
                       className="object-cover"
                       sizes="(max-width: 1280px) 100vw, 1216px"
@@ -58,7 +65,7 @@ export function GalleryBanner() {
                 Our space
               </p>
               <h2 className="mt-3 font-display text-balance text-3xl font-semibold leading-[1.05] tracking-[-0.02em] sm:text-4xl">
-                Inside <span className="text-primary-foreground/90">Umbrella Health.</span>
+                Inside <span className="text-primary-foreground/90">Umbrella Health NYC</span>
               </h2>
               <div className="mt-6">
                 <BookButton variant="light">Book your appointment</BookButton>
