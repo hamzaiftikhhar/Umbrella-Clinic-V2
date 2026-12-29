@@ -14,9 +14,8 @@ export function Testimonials() {
             as="h2"
             id="reviews-heading"
             eyebrow="Verified patient reviews"
-            title="Real stories from"
-            accent="real people."
-            description="See why patients across New York trust Umbrella Health for primary care, specialty medicine, diagnostics, and preventive health."
+            title="Real Patient Stories from Our Medical Clinic NYC"
+            description="See why patients across New York trust Umbrella Health NYC for primary care, specialty medicine, diagnostics, and preventive health."
             className="max-w-2xl"
           />
           <Link
