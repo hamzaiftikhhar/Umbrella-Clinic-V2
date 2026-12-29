@@ -1,5 +1,5 @@
+import { Link } from "@/components/AppLink";
 import { Container } from "./primitives/Container";
-import { InsuranceFinderDialog } from "./InsuranceFinderDialog";
 import { geoImgProps } from "./primitives/GeoImage";
 import { TOTAL_IN_NETWORK_PLANS } from "@/data/insurance-network";
 import { TOTAL_INSURANCE_CARRIERS } from "@/data/insurance-carriers";
@@ -39,10 +39,16 @@ export function InsuranceLogoBar() {
           <div className="text-center sm:text-left">
             <p className="text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground">
               We accept {TOTAL_INSURANCE_CARRIERS.toLocaleString()}+ carriers and{" "}
-              {TOTAL_IN_NETWORK_PLANS.toLocaleString()}+ in-network plans across NYC
+              {TOTAL_IN_NETWORK_PLANS.toLocaleString()}+ in-network plans for primary care NYC and
+              specialty visits
             </p>
           </div>
-          <InsuranceFinderDialog />
+          <Link
+            href="/insurance"
+            className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-card px-4 py-2 text-sm font-medium text-primary transition-colors hover:border-primary/30 hover:bg-muted/40"
+          >
+            Find your insurance
+          </Link>
         </div>
 
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6 lg:gap-4">
