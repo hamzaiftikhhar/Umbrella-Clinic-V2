@@ -4,7 +4,6 @@ import { Container } from "./primitives/Container";
 import { PremiumIcon } from "./primitives/IconBadge";
 import { GeoImage } from "./primitives/GeoImage";
 import { IMG } from "@/data/images";
-import { getImageAlt } from "@/data/image-seo";
 import type { HealthIconName, LucideIconKey } from "@/components/icons/icon-keys";
 
 const points: {
@@ -15,33 +14,32 @@ const points: {
 }[] = [
   {
     healthIcon: "stethoscope",
-    title: "Experienced Primary Care Physicians & Specialists",
+    title: "Primary Care Manhattan Team and Specialists",
     description:
-      "Board-certified doctors who know your history and coordinate care across specialties.",
+      "Board-certified physicians get to know your history and coordinate your care across specialties.",
   },
   {
     healthIcon: "heart-rate",
     title: "Built Around You",
-    description:
-      "Personalized treatment plans tailored to your lifestyle, goals, and long-term wellness.",
+    description: "We tailor your treatment plan to your lifestyle, goals, and long-term wellness.",
   },
   {
     healthIcon: "scanner",
-    title: "Advanced Diagnostics",
+    title: "Advanced Diagnostics at Our Medical Clinic in Manhattan",
     description:
-      "In-house testing and imaging so you get answers faster - without leaving the clinic.",
+      "We run testing and imaging in-house, so you get answers faster without leaving the clinic.",
   },
   {
     healthIcon: "hospital",
-    title: "Multispeciality Healthcare",
+    title: "Multispecialty Care: Primary Care and Specialists in NYC",
     description:
-      "Primary care, cardiology, neurology, sleep, pain, and more under one coordinated roof.",
+      "Primary care, cardiology, neurology, sleep medicine, pain management, and more work together under one roof.",
   },
   {
     iconKey: "clock",
-    title: "Same-Day Appointments & Coordinated Care",
+    title: "Same-Day Appointments and Coordinated Care",
     description:
-      "Timely access when you need it, with specialists and primary care working as one team.",
+      "Get timely access when you need it, with primary care and specialists working as one team.",
   },
 ];
 
@@ -64,13 +62,14 @@ export function UmbrellaDifference() {
               id="difference-heading"
               className="font-display mt-6 max-w-xl text-balance text-4xl font-semibold leading-[1.04] tracking-[-0.02em] text-foreground sm:text-5xl"
             >
-              Why Patients Choose Umbrella Health In <span className="text-primary">New York?</span>
+              Why Patients Choose Umbrella Health for Primary Care in{" "}
+              <span className="text-primary">New York</span>
             </h2>
 
             <p className="mt-5 max-w-xl text-base font-normal leading-relaxed text-muted-foreground sm:text-lg">
-              Experience patient-centered healthcare from trusted primary care doctors in NYC. At
-              Umbrella Health, we combine clinical expertise, compassionate care, and personalized
-              treatment to help you achieve better long-term health.
+              Patients across Manhattan choose Umbrella Health for primary care in New York because
+              one team handles prevention, ongoing care, and specialist visits. We build every plan
+              around your history, your goals, and your long-term health.
             </p>
 
             <div className="mt-10 flex flex-col gap-5 border-t border-border/50 pt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
@@ -99,7 +98,7 @@ export function UmbrellaDifference() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1.375rem] bg-muted shadow-[var(--shadow-elegant)]">
               <GeoImage
                 src={IMG.premiumDoctorPortrait}
-                alt={getImageAlt("drRajat")}
+                alt="Dr. Rajat Lamington, primary care Manhattan, Umbrella Health"
                 fill
                 className="object-cover object-top"
                 sizes="(max-width: 1024px) 90vw, 480px"
