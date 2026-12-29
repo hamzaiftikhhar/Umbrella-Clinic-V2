@@ -37,7 +37,7 @@ export const SITE_FAQS = [
 export const FOOTER_TAGLINE = "Connect with us.";
 
 export const FOOTER_DESCRIPTION =
-  "Umbrella Health combines primary care, specialty medicine, advanced diagnostics, and preventive health under one roof in Lower Manhattan, helping patients make smarter decisions through data-driven care.";
+  "Umbrella Health combines primary care NYC, specialty medicine, advanced diagnostics, and preventive health under one roof at 32 West 14th Street, near Union Square.";
 
 export const FEATURED_SERVICE_COPY = {
   title: "Medical Weight Loss, Backed By Data",
