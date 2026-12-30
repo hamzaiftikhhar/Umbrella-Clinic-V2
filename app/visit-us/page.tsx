@@ -13,7 +13,6 @@ import type { LucideIconKey } from "@/components/icons/icon-keys";
 import { BOOKING_URL, CLINIC_MAP_EMBED_URL, SITE_ADDRESS, SITE_PHONE } from "@/lib/site";
 import { medicalClinicSchema } from "@/lib/schema";
 import { CLINIC_HOURS_DISPLAY } from "@/data/clinic-hours";
-import { SynapseContactEmbed } from "@/components/SynapseContactEmbed";
 import { ContactForm } from "@/components/site/ContactForm";
 
 const seo = buildPageSeo({
@@ -217,23 +216,6 @@ function Page() {
             <Reveal delay={0.08}>
               <ContactForm />
             </Reveal>
-          </div>
-        </Container>
-      </section>
-
-      <section className="py-14 sm:py-20 md:py-28" aria-labelledby="ai-assistant-heading">
-        <Container>
-          <div className="mx-auto max-w-[540px]">
-            <SectionHeading
-              as="h2"
-              id="ai-assistant-heading"
-              align="center"
-              eyebrow="AI assistant"
-              title="Chat with"
-              accent="Umbrella Health."
-              description="Ask about doctors, insurance, hours, and booking - the same assistant as the Chat button."
-            />
-            <SynapseContactEmbed />
           </div>
         </Container>
       </section>
