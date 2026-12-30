@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { SiteLayout } from "@/components/SiteLayout";
-import { SynapseChatWidget } from "@/components/SynapseChatWidget";
 import { LayoutJsonLd } from "@/components/LayoutJsonLd";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 import { DEFAULT_OG_IMAGE } from "@/lib/schema";
@@ -51,7 +50,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <LayoutJsonLd />
         <SiteLayout>{children}</SiteLayout>
-        <SynapseChatWidget />
       </body>
     </html>
   );
